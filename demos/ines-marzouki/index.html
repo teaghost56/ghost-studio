@@ -1,0 +1,1160 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Inès Marzouki Architect</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: drafting-sheet system. Faint 24px grid paper, title blocks, dimension lines, sheet-numbered pages; one Sidi Bou Saïd blue accent */
+:root{
+  --paper:#E8EAE5; --paper-2:#F3F4F0; --ink:#1D2320; --graphite:#5E6561; --stone:#C9CEC6;
+  --blue:#1F4A6B; --blue-2:#2B5E86; --on-blue:#E9EFF3; --rule:rgba(29,35,32,.18); --rule-2:rgba(29,35,32,.09); --grid:rgba(29,35,32,.035);
+  --err:#A13B2C; --live:#6FA36A;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --read:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --gl:max(clamp(16px,4vw,64px),env(safe-area-inset-left,0px));
+  --gr:max(clamp(16px,4vw,64px),env(safe-area-inset-right,0px));
+  --col:clamp(12px,2vw,28px);
+  --sec:clamp(88px,12vw,180px);
+  --ease:cubic-bezier(.16,1,.3,1);
+  color-scheme:light;
+}
+html{background:var(--paper)}
+body{background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:var(--read);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:var(--blue);color:var(--on-blue)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p,ul,dl,dd,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+
+.wrap{padding-left:var(--gl);padding-right:var(--gr)}
+.sec{padding-block:var(--sec)}
+.sec-b{padding-bottom:var(--sec)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--col)}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.04em;line-height:1.5}
+.sheet{color:var(--graphite);text-transform:uppercase;letter-spacing:.1em;font-family:var(--mono);font-size:.7rem}
+.disp{font-family:var(--display);font-stretch:125%;font-weight:300;text-transform:uppercase;letter-spacing:-.01em}
+.h2{font-family:var(--display);font-stretch:118%;font-weight:300;font-size:clamp(2.1rem,4.6vw,4.4rem);line-height:.98;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
+.h2 em,.disp em{font-family:var(--read);font-style:italic;font-weight:300;text-transform:none;font-stretch:100%;letter-spacing:0}
+.big-serif{font-family:var(--read);font-weight:300;font-size:clamp(1.7rem,3.2vw,3rem);line-height:1.14;text-wrap:pretty;max-width:30ch}
+.body{color:var(--graphite);max-width:60ch}
+.body p+p{margin-top:1em}
+.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.ln>span{display:inline-block;will-change:transform}
+.hh-name .ln,.ph-t .ln,.pp-t .ln,.cta-h .ln{padding-top:.16em;margin-top:-.16em}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,72px)}
+
+/* controls */
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-stretch:110%;font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper-2);padding:16px 24px;transition:background .5s var(--ease)}
+.btn:hover{background:var(--blue)}
+.btn-light{background:var(--on-blue);color:var(--blue)}
+.btn-light:hover{background:var(--paper-2);color:var(--ink)}
+.ulink{font-family:var(--display);font-stretch:110%;font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:3px;transition:color .4s}
+.ulink:hover{color:var(--blue)}
+.avail{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+.avail i{width:7px;height:7px;background:var(--live);animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(111,163,106,.7)}70%{box-shadow:0 0 0 9px rgba(111,163,106,0)}100%{box-shadow:0 0 0 0 rgba(111,163,106,0)}}
+
+/* dimension line + title block */
+.dim{position:relative;height:14px;margin-bottom:12px;color:var(--graphite)}
+.dim::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid currentColor;transform-origin:center;transform:scaleX(var(--d,1))}
+.dim i{position:absolute;top:0;width:1px;height:14px;background:currentColor;left:0}
+.dim i+i{left:auto;right:0}
+.dim i::after{content:"";position:absolute;left:-4px;top:6px;width:9px;height:1px;background:currentColor;transform:rotate(-45deg)}
+.dim span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 10px;font-family:var(--mono);font-size:.68rem;white-space:nowrap}
+.tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--ink);background:var(--paper-2)}
+.tb div{padding:9px 12px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);min-width:0}
+.tb div:nth-child(3n){border-right:0}
+.tb div:nth-last-child(-n+3){border-bottom:0}
+.tb dt{font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
+.tb dd{font-family:var(--display);font-stretch:105%;font-size:.86rem;font-weight:500;margin-top:2px}
+.tb-wide{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tb-wide div:nth-child(3n){border-right:1px solid var(--rule)}
+.tb-wide div:nth-child(6n){border-right:0}
+.tb-wide div:nth-last-child(-n+3){border-bottom:1px solid var(--rule)}
+.tb-wide div:nth-last-child(-n+6){border-bottom:0}
+
+/* loader / curtain / cursor */
+.loader{pointer-events:none;position:fixed;inset:0;z-index:1200;background:var(--paper);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
+.loader.done{opacity:0;visibility:hidden}
+.loader svg{width:min(78vw,520px);height:auto}
+.loader svg *{fill:none;stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.8s var(--ease) forwards}
+.loader svg .sun{stroke:var(--blue);stroke-dasharray:4 5;animation:none;stroke-dashoffset:0;opacity:0;animation:appear .6s 1.2s forwards}
+.loader svg .g2{animation-delay:.25s}.loader svg .g3{animation-delay:.5s}.loader svg .g4{animation-delay:.75s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes appear{to{opacity:1}}
+.loader-cap{position:absolute;left:var(--gl);right:var(--gr);bottom:max(28px,env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
+.curtain{pointer-events:none;position:fixed;inset:0;z-index:1100;background:var(--blue);color:var(--on-blue);visibility:hidden;transform:translateX(-100%);display:grid;place-items:center}
+.curtain-in{display:grid;gap:10px;justify-items:center;overflow:hidden}
+.curtain-code{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em}
+.curtain-label{font-family:var(--display);font-stretch:125%;font-weight:300;text-transform:uppercase;font-size:clamp(2rem,6vw,5rem);line-height:1}
+.xh,.xh-c{position:fixed;left:0;top:0;pointer-events:none;z-index:1300;display:none}
+.has-cursor .xh,.has-cursor .xh-c{display:block}
+.xh{width:24px;height:24px;margin:-12px 0 0 -12px;mix-blend-mode:difference}
+.xh::before,.xh::after{content:"";position:absolute;background:var(--paper-2);transition:transform .5s var(--ease)}
+.xh::before{left:11.5px;top:0;width:1px;height:24px}
+.xh::after{top:11.5px;left:0;height:1px;width:24px}
+.xh.link::before{transform:rotate(45deg) scale(1.5)}
+.xh.link::after{transform:rotate(45deg) scale(1.5)}
+.xh-c{font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;color:var(--paper-2);mix-blend-mode:difference;white-space:nowrap;margin:14px 0 0 14px}
+.has-cursor,.has-cursor a,.has-cursor button,.has-cursor label,.has-cursor .hs{cursor:none}
+.has-cursor input,.has-cursor textarea{cursor:text}
+
+/* header / menu */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--paper);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:max(14px,calc(env(safe-area-inset-top,0px) + 8px));padding-bottom:14px;transition:transform .8s var(--ease)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:1001;background:var(--paper)}
+.nav.hide{transform:translateY(-105%)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mono-gram{width:34px;height:34px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--display);font-stretch:125%;font-weight:500;font-size:.72rem;letter-spacing:.04em;flex:none}
+.brand b{font-family:var(--display);font-stretch:118%;font-weight:500;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.brand small{display:block;font-family:var(--mono);font-size:.6rem;color:var(--graphite);letter-spacing:.08em;text-transform:uppercase}
+.nav-links{display:flex;gap:clamp(14px,2.4vw,36px)}
+.nav-links a{display:flex;align-items:baseline;gap:7px;font-family:var(--display);font-stretch:110%;font-size:.8rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;padding-block:6px;border-bottom:1px solid transparent;transition:border-color .4s,color .4s}
+.nav-links a span{font-family:var(--mono);font-size:.6rem;color:var(--graphite);font-weight:400}
+.nav-links a:hover{color:var(--blue)}
+.nav-links a.active{border-bottom-color:var(--ink)}
+.nav-links a.active span{color:var(--blue)}
+.nav-right{display:flex;align-items:center;gap:24px}
+.menu-btn{display:none;font-family:var(--display);font-stretch:110%;font-size:.78rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink);padding:9px 14px}
+.menu{position:fixed;inset:0;z-index:990;background:var(--paper);background-image:inherit;display:flex;flex-direction:column;justify-content:space-between;padding-top:calc(env(safe-area-inset-top,0px) + 100px);padding-bottom:max(28px,env(safe-area-inset-bottom,0px));transform:translateX(100%);visibility:hidden;transition:transform .8s var(--ease),visibility 0s .8s}
+.menu.open{transform:none;visibility:visible;transition:transform .8s var(--ease),visibility 0s}
+.menu-list{border-top:1px solid var(--rule)}
+.menu-list a{display:flex;justify-content:space-between;align-items:baseline;padding-block:16px;border-bottom:1px solid var(--rule);font-family:var(--display);font-stretch:125%;font-weight:300;text-transform:uppercase;font-size:clamp(2rem,9vw,3.4rem);line-height:1}
+.menu-list a span{font-family:var(--mono);font-size:.7rem;color:var(--graphite)}
+.menu-list a.active{color:var(--blue)}
+
+/* media */
+.media{position:relative;overflow:hidden;background:var(--stone);max-width:100%;isolation:isolate}
+.media-in{position:absolute;inset:0;will-change:transform}
+.media-z{position:absolute;inset:0;background-size:cover;background-position:center;transition:clip-path .9s var(--ease)}
+.media::after{content:"";position:absolute;inset:0;z-index:2;background:var(--blue);mix-blend-mode:multiply;opacity:var(--bp,0);pointer-events:none}
+.hcard .media::before,.sr-img .media::before{content:"";position:absolute;inset:6px;z-index:3;opacity:0;transition:opacity .5s var(--ease);pointer-events:none;background:linear-gradient(var(--ink),var(--ink)) 0 0/14px 1px,linear-gradient(var(--ink),var(--ink)) 0 0/1px 14px,linear-gradient(var(--ink),var(--ink)) 100% 0/14px 1px,linear-gradient(var(--ink),var(--ink)) 100% 0/1px 14px,linear-gradient(var(--ink),var(--ink)) 0 100%/14px 1px,linear-gradient(var(--ink),var(--ink)) 0 100%/1px 14px,linear-gradient(var(--ink),var(--ink)) 100% 100%/14px 1px,linear-gradient(var(--ink),var(--ink)) 100% 100%/1px 14px;background-repeat:no-repeat}
+.hcard:hover .media-z,.sr-img:hover .media-z{clip-path:inset(18px)}
+.hcard:hover .media::before,.sr-img:hover .media::before{opacity:1}
+.mk{background-image:linear-gradient(var(--blue),var(--blue));background-repeat:no-repeat;background-size:var(--mk,100%) 2px;background-position:0 96%}
+.media-z img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s var(--ease)}
+.media-z img.ok{opacity:1}
+.r-45{aspect-ratio:4/5}.r-43{aspect-ratio:4/3}.r-34{aspect-ratio:3/4}.r-32{aspect-ratio:3/2}.r-21{aspect-ratio:21/9}.r-169{aspect-ratio:16/9}.r-11{aspect-ratio:1}
+figcaption{margin-top:12px;font-family:var(--mono);font-size:.68rem;color:var(--graphite);letter-spacing:.03em}
+
+/* home hero */
+.hh{padding-top:clamp(110px,15vh,150px);padding-bottom:clamp(56px,7vw,100px)}
+.hh-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,88px);align-items:end}
+.hh-txt{display:grid;gap:clamp(20px,2.6vw,32px);align-content:end}
+.hh-name{font-family:var(--display);font-stretch:125%;font-weight:250;text-transform:uppercase;font-size:clamp(3.2rem,9.6vw,10.5rem);line-height:.86;letter-spacing:-.025em;margin-top:8px}
+.hh-name .ln:last-child>span{font-weight:600}
+.hh-role{font-family:var(--display);font-stretch:112%;font-size:.9rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--ink);padding-top:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.hh-lede{font-size:clamp(1.15rem,1.6vw,1.45rem);line-height:1.45;color:var(--ink);max-width:40ch}
+.hh-acts{display:flex;align-items:center;flex-wrap:wrap;gap:20px 32px}
+.hh-fig .tb{margin-top:-1px}
+.facts-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);margin-top:clamp(48px,6vw,88px)}
+.facts-strip div{padding:18px 16px 0 0;min-width:0}
+.facts-strip b{display:block;font-family:var(--display);font-stretch:125%;font-weight:250;font-size:clamp(2.6rem,5vw,4.6rem);line-height:1;font-variant-numeric:tabular-nums}
+.facts-strip span{display:block;margin-top:8px;font-size:.92rem;color:var(--graphite);max-width:22ch;line-height:1.4}
+.intro2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:var(--col)}
+.intro2>.sheet{padding-top:.8em}
+
+/* horizontal strip */
+.hs-ctrl{display:flex;align-items:center;gap:16px}
+.hs-ctrl button{width:46px;height:46px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--display);font-size:1rem;transition:background .4s,color .4s}
+.hs-ctrl button:hover{background:var(--ink);color:var(--paper-2)}
+.hs{display:grid;grid-auto-flow:column;grid-auto-columns:min(34vw,460px);gap:var(--col);overflow-x:auto;scroll-snap-type:x mandatory;padding-left:var(--gl);padding-right:var(--gr);scroll-padding-left:var(--gl);scrollbar-width:none;overscroll-behavior-x:contain;user-select:none}
+.hs::-webkit-scrollbar{display:none}
+.hs.drag{scroll-snap-type:none}
+.hcard{scroll-snap-align:start;display:grid;gap:12px;min-width:0}
+.hcard img{-webkit-user-drag:none}
+.hc-top{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:8px;color:var(--graphite)}
+.hc-t{font-family:var(--display);font-stretch:118%;font-weight:400;font-size:clamp(1.3rem,1.9vw,1.75rem);text-transform:uppercase;line-height:1.05;letter-spacing:-.01em;transition:color .4s}
+.hcard:hover .hc-t{color:var(--blue)}
+.hc-m{font-size:.92rem;color:var(--graphite)}
+
+/* drawing to building */
+.d2b-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr) minmax(0,.8fr);gap:var(--col);align-items:end}
+.d2b-txt{display:grid;gap:22px;align-self:start}
+.d2b-grid>*,.pp-plans>*,.hh-grid>*,.ab-intro>*{min-width:0}
+.plan-box{background:var(--paper-2);border:1px solid var(--rule);padding:clamp(12px,2vw,28px);overflow-x:auto}
+.plan-box svg{display:block;width:100%;min-width:460px;height:auto}
+
+/* spec table */
+.spec{border-top:1px solid var(--ink)}
+.spec-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:var(--col);padding-block:18px;border-bottom:1px solid var(--rule);align-items:baseline;transition:background .4s,padding .6s var(--ease)}
+a.spec-row:hover{background:var(--paper-2);padding-left:14px}
+.spec-head{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite);padding-block:10px}
+.s-n{font-family:var(--display);font-stretch:115%;font-weight:400;font-size:clamp(1.1rem,1.6vw,1.45rem);text-transform:uppercase;letter-spacing:-.005em}
+.s-f{font-variant-numeric:tabular-nums}
+.s-d{color:var(--graphite);font-size:.95rem}
+
+/* blue band + footer */
+.cta-band{background:var(--blue);color:var(--on-blue);padding-block:clamp(80px,11vw,170px)}
+.cta-in{display:grid;gap:32px}
+.cta-h{font-family:var(--display);font-stretch:125%;font-weight:250;text-transform:uppercase;font-size:clamp(2.6rem,7.4vw,7.6rem);line-height:.9;letter-spacing:-.02em}
+.cta-h em{font-family:var(--read);font-style:italic;text-transform:none;font-stretch:100%;font-weight:300;letter-spacing:0}
+.cta-acts{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center}
+.link-light{color:var(--on-blue)}
+.cta-band .avail{color:var(--on-blue)}
+.foot{padding-block:40px max(28px,env(safe-area-inset-bottom,0px))}
+.tblock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--ink);background:var(--paper-2)}
+.tb-cell{padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:.92rem;line-height:1.5;min-width:0;overflow-wrap:anywhere}
+.tb-cell:nth-child(4n){border-right:0}
+.tb-cell:nth-last-child(-n+4){border-bottom:0}
+.tb-cell .k{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite);margin-bottom:6px}
+.tb-name b{font-family:var(--display);font-stretch:125%;font-weight:400;text-transform:uppercase;font-size:1.2rem;line-height:1.1;display:block}
+.tb-links{display:flex;flex-wrap:wrap;gap:4px 14px;align-content:start}
+.tb-links .k{width:100%}
+.tb-links a:hover,.tb-cell button:hover{color:var(--blue)}
+.tb-cell button{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* page heads */
+.ph{padding-top:clamp(120px,17vh,180px);padding-bottom:clamp(48px,6vw,90px)}
+.ph-t{font-family:var(--display);font-stretch:125%;font-weight:250;text-transform:uppercase;font-size:clamp(3rem,10vw,10rem);line-height:.86;letter-spacing:-.025em;margin-top:20px}
+.ph-t em{font-family:var(--read);font-style:italic;text-transform:none;font-stretch:100%;font-weight:300;letter-spacing:-.01em}
+.ph-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--col);align-items:end;margin-top:clamp(28px,4vw,56px);border-top:1px solid var(--ink);padding-top:22px}
+.ph-lede{font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.42;max-width:42ch}
+.ph-side{color:var(--graphite);font-size:1rem;max-width:42ch}
+
+/* work sheets */
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.filters button{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--rule);padding:8px 12px;transition:all .4s}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
+.sheet-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-block:clamp(40px,5vw,72px);border-top:1px solid var(--ink);align-items:start}
+.sheet-row.rev .sr-img{order:2}
+.sheet-row.is-out{display:none}
+.sr-img{display:block}
+.sr-info{display:grid;gap:20px;min-width:0}
+.sr-t{font-family:var(--display);font-stretch:120%;font-weight:300;text-transform:uppercase;font-size:clamp(2rem,3.6vw,3.4rem);line-height:.95;letter-spacing:-.015em}
+.sr-t a:hover{color:var(--blue)}
+.kv{border-top:1px solid var(--rule)}
+.kv div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:14px;padding-block:9px;border-bottom:1px solid var(--rule);font-size:.92rem}
+.kv dt{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);padding-top:4px}
+.sr-plan svg{display:block;width:100%;height:auto;max-height:220px}
+
+/* project */
+.pp-head{padding-top:clamp(116px,16vh,170px);padding-bottom:clamp(28px,4vw,48px)}
+.pp-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.pp-t{font-family:var(--display);font-stretch:125%;font-weight:250;text-transform:uppercase;font-size:clamp(2.8rem,9vw,9rem);line-height:.88;letter-spacing:-.025em;margin-top:24px}
+.pp-sub{margin-top:18px;font-size:1.2rem;color:var(--graphite)}
+.pp-hero .tb{margin-top:-1px}
+.pp-concept{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:var(--col)}
+.pp-concept>.sheet{padding-top:.6em}
+.pp-concept-in{display:grid;gap:36px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:var(--col);max-width:none;font-size:1.02rem}
+.pp-gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--col);row-gap:clamp(48px,6vw,96px);padding-bottom:var(--sec)}
+.pp-gal .g1{grid-column:1/-1}
+.pp-gal .g2{grid-column:1/6}
+.pp-gal .g3{grid-column:7/13;align-self:end}
+.quote-band{background:var(--blue);color:var(--on-blue)}
+.quote-band .sheet{color:rgba(233,239,243,.7)}
+.quote-band blockquote{font-family:var(--read);font-weight:300;font-style:italic;font-size:clamp(2rem,4.4vw,4.2rem);line-height:1.08;max-width:24ch;margin:28px 0 40px}
+.quote-band .body{color:rgba(233,239,243,.82)}
+.pp-plans{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.pl-side{display:grid;gap:40px;min-width:0}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.sw{display:grid;gap:8px;font-size:.82rem;line-height:1.3}
+.sw i{display:block;aspect-ratio:1;border:1px solid var(--rule)}
+.sw em{font-family:var(--mono);font-style:normal;font-size:.62rem;color:var(--graphite)}
+.pp-last{padding-bottom:var(--sec)}
+.pn{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:var(--sec)}
+.pn-a{display:grid;gap:12px;padding:clamp(24px,3vw,44px) 0;transition:color .4s}
+.pn-r{text-align:right;border-left:1px solid var(--rule);padding-left:var(--col)}
+.pn-a:first-child{padding-right:var(--col)}
+.pn-a:hover{color:var(--blue)}
+.pn-a .mono{color:var(--graphite)}
+.pn-t{font-family:var(--display);font-stretch:122%;font-weight:300;text-transform:uppercase;font-size:clamp(1.6rem,3.6vw,3.4rem);line-height:.95}
+
+/* about */
+.ab-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.ab-txt{display:grid;gap:28px}
+.sig{font-family:var(--read);font-style:italic;font-size:2.4rem;line-height:1;color:var(--blue)}
+.ab-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--col)}
+.ab-how div{border-top:1px solid var(--ink);padding-top:18px;min-width:0}
+.ab-how h3,.net h3{font-family:var(--display);font-stretch:115%;font-weight:400;font-size:1.15rem;text-transform:uppercase;letter-spacing:.01em;margin-bottom:10px;line-height:1.2}
+.ab-how p{color:var(--graphite);font-size:1rem}
+.tl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--col)}
+.tl{border-left:1px solid var(--ink);padding-left:32px;display:grid;gap:36px}
+.tl-item{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.tl-item::before{content:"";position:absolute;left:-37px;top:.45em;width:9px;height:9px;background:var(--blue)}
+.tl-item:first-child::before{background:var(--live)}
+.tl-y{font-family:var(--mono);font-size:.74rem;color:var(--graphite);padding-top:.25em;font-variant-numeric:tabular-nums}
+.tl-r{font-family:var(--display);font-stretch:115%;font-weight:500;text-transform:uppercase;font-size:1rem;letter-spacing:.02em}
+.tl-d{color:var(--graphite);font-size:.98rem;margin-top:4px}
+.net{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-left:1px solid var(--rule)}
+.net div{padding:20px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper-2);min-width:0}
+.net p{color:var(--graphite);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;border:1px solid var(--rule);background:var(--paper-2);padding:7px 11px}
+
+/* services */
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--col)}
+.offer{border:1px solid var(--ink);background:var(--paper-2);display:grid;grid-template-rows:auto auto 1fr auto;min-width:0}
+.offer-top{display:flex;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--rule);font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--graphite)}
+.offer-body{padding:24px 20px;display:grid;gap:14px;align-content:start}
+.offer h2{font-family:var(--display);font-stretch:120%;font-weight:400;text-transform:uppercase;font-size:clamp(1.4rem,2.2vw,2rem);line-height:1;letter-spacing:-.01em}
+.offer .fee{font-family:var(--read);font-size:1.4rem;color:var(--blue)}
+.offer .body{font-size:1rem}
+.offer ul{padding:0 20px 20px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.offer li{font-size:.9rem;padding-block:7px;border-top:1px solid var(--rule-2)}
+.offer-foot{border-top:1px solid var(--rule);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.proc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--col);position:relative}
+.proc::before{content:"";position:absolute;left:0;right:0;top:4px;border-top:1px solid var(--blue)}
+.proc div{position:relative;padding-top:30px;min-width:0}
+.proc div::before{content:"";position:absolute;left:0;top:0;width:9px;height:9px;background:var(--blue)}
+.proc .k{font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;color:var(--graphite);text-transform:uppercase}
+.proc h3{font-family:var(--display);font-stretch:115%;font-weight:400;text-transform:uppercase;font-size:1.1rem;margin:10px 0 8px}
+.proc p{font-size:.95rem;color:var(--graphite)}
+.proc .dur{display:block;margin-top:12px;font-family:var(--mono);font-size:.68rem;color:var(--blue)}
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding-block:22px;font-family:var(--display);font-stretch:112%;font-weight:400;font-size:clamp(1.05rem,1.6vw,1.35rem);text-transform:uppercase;letter-spacing:.005em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);font-size:1.2rem;color:var(--blue);transition:transform .5s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding-bottom:24px;max-width:64ch;color:var(--graphite)}
+.faq-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--col)}
+
+/* contact */
+.contact-grid{align-items:start}
+.c-info{grid-column:1/5;display:grid;gap:28px;position:sticky;top:96px}
+.c-item{display:grid;gap:6px;border-top:1px solid var(--ink);padding-top:14px}
+.c-item .label{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
+.c-item .v{font-family:var(--display);font-stretch:112%;font-weight:400;font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.3;overflow-wrap:anywhere}
+.c-item .v a:hover{color:var(--blue)}
+.c-item p{font-size:.95rem;color:var(--graphite)}
+.copy{justify-self:start;font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);border-bottom:1px solid currentColor}
+.call-box{background:var(--blue);color:var(--on-blue);padding:22px;display:grid;gap:10px}
+.call-box b{font-family:var(--display);font-stretch:118%;font-weight:400;text-transform:uppercase;font-size:1.2rem}
+.call-box p{font-size:.95rem;color:rgba(233,239,243,.85)}
+.c-form{grid-column:6/13;min-width:0;background:var(--paper-2);border:1px solid var(--ink);padding:clamp(20px,3.4vw,48px)}
+form{display:grid;gap:30px}
+.field{display:grid;gap:8px;position:relative}
+.field>label,.field legend{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite);padding:0}
+.field legend{margin-bottom:10px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:30px var(--col)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;font-size:1.05rem;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:0;padding:12px 14px;transition:border-color .4s,background .4s;appearance:none;-webkit-appearance:none}
+input::placeholder,textarea::placeholder{color:rgba(94,101,97,.75)}
+select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 13px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+textarea{resize:vertical;min-height:140px;line-height:1.5}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);background:var(--paper-2)}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--err)}
+.err{font-size:.85rem;color:var(--err);min-height:1.2em}
+.hint{position:absolute;right:0;top:0;font-family:var(--mono);font-size:.62rem;color:var(--graphite);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;padding:9px 13px;border:1px solid var(--rule);background:var(--paper);transition:all .4s var(--ease);user-select:none}
+.chips label:hover{border-color:var(--ink)}
+.chips input:checked+label{background:var(--blue);color:var(--on-blue);border-color:var(--blue)}
+.chips input:focus-visible+label{outline:2px solid var(--blue);outline-offset:2px}
+.field.invalid .chips label{border-color:rgba(161,59,44,.5)}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.submit{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--paper-2);padding:16px 26px;font-family:var(--display);font-stretch:110%;font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:background .4s}
+.submit:hover{background:var(--blue)}
+.submit[disabled]{opacity:.6}
+.submit .arr::before{content:"→"}
+.fine{font-size:.85rem;color:var(--graphite);max-width:36ch}
+.form-status{font-size:.95rem;padding:14px 16px;border-left:3px solid currentColor}
+.form-status.is-error{color:var(--err);background:rgba(161,59,44,.06)}
+.sent{display:grid;gap:22px}
+.sent .label{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--live)}
+.sent h2{font-family:var(--display);font-stretch:122%;font-weight:300;text-transform:uppercase;font-size:clamp(2rem,4vw,3.4rem);line-height:.95}
+.sent h2 em{font-family:var(--read);text-transform:none;font-stretch:100%}
+.sent dl{border-top:1px solid var(--rule)}
+.sent dl div{display:grid;grid-template-columns:130px 1fr;gap:14px;padding-block:10px;border-bottom:1px solid var(--rule);font-size:.95rem}
+.sent dt{color:var(--graphite)}
+.sent .cta{font-family:var(--display);font-stretch:110%;font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid currentColor;justify-self:start}
+.nf{min-height:80vh;display:grid;align-content:center;gap:28px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hh-grid{grid-template-columns:1fr}
+  .hh-fig{max-width:560px}
+  .d2b-grid{grid-template-columns:1fr 1fr}
+  .d2b-txt{grid-column:1/-1}
+  .tb-wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tb-wide div:nth-child(3n){border-right:0}
+  .tb-wide div:nth-last-child(-n+6){border-bottom:1px solid var(--rule)}
+  .tb-wide div:nth-last-child(-n+3){border-bottom:0}
+  .pp-plans{grid-template-columns:1fr}
+  .proc{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}
+  .proc::before{display:none}
+  .c-info{grid-column:1/-1;position:static;grid-template-columns:1fr 1fr;margin-bottom:48px}
+  .c-form{grid-column:1/-1}
+  .net{grid-template-columns:1fr 1fr}
+}
+@media (max-width:800px){
+  body{font-size:17px}
+  .nav-links,.nav-right .avail{display:none}
+  .menu-btn{display:inline-block}
+  .brand small{display:none}
+  .intro2,.pp-concept,.tl-grid,.faq-grid{grid-template-columns:1fr;row-gap:20px}
+  .facts-strip{grid-template-columns:1fr 1fr;row-gap:28px}
+  .hs{grid-auto-columns:80vw}
+  .d2b-grid{grid-template-columns:1fr}
+  .spec-row{grid-template-columns:1fr auto;row-gap:4px}
+  .spec-head{display:none}
+  .s-n{grid-column:1/-1}
+  .tblock{grid-template-columns:1fr 1fr}
+  .tb-cell:nth-child(4n){border-right:1px solid var(--rule)}
+  .tb-cell:nth-child(2n){border-right:0}
+  .tb-cell:nth-last-child(-n+4){border-bottom:1px solid var(--rule)}
+  .tb-cell:nth-last-child(-n+2){border-bottom:0}
+  .ph-row{grid-template-columns:1fr;row-gap:18px}
+  .filters{justify-content:flex-start}
+  .sheet-row{grid-template-columns:1fr}
+  .sheet-row.rev .sr-img{order:0}
+  .cols2{grid-template-columns:1fr}
+  .pp-gal .g2,.pp-gal .g3{grid-column:1/-1}
+  .pn{grid-template-columns:1fr}
+  .pn-r{text-align:left;border-left:0;border-top:1px solid var(--rule);padding-left:0}
+  .ab-intro,.ab-how{grid-template-columns:1fr}
+  .ab-how{row-gap:32px}
+  .tl-item{grid-template-columns:1fr;gap:4px}
+  .offers{grid-template-columns:1fr}
+  .proc{grid-template-columns:1fr 1fr}
+  .grid>*{grid-column:1/-1!important}
+  .c-info{grid-template-columns:1fr}
+  .f-row{grid-template-columns:1fr}
+  .sent dl div{grid-template-columns:1fr;gap:2px}
+}
+@media (max-width:480px){
+  .tb{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tb div:nth-child(3n){border-right:1px solid var(--rule)}
+  .tb div:nth-child(2n){border-right:0}
+  .tb div:nth-last-child(-n+3){border-bottom:1px solid var(--rule)}
+  .tb div:nth-last-child(-n+2){border-bottom:0}
+  .tb-wide{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tb-wide div:nth-child(3n){border-right:1px solid var(--rule)}
+  .tb-wide div:nth-child(2n){border-right:0}
+  .tb-wide div:nth-last-child(-n+3){border-bottom:1px solid var(--rule)}
+  .tb-wide div:nth-last-child(-n+2){border-bottom:0}
+  .tblock{grid-template-columns:1fr}
+  .tb-cell{border-right:0!important;border-bottom:1px solid var(--rule)!important}
+  .tb-cell:last-child{border-bottom:0!important}
+  .net,.proc,.offer ul,.swatches{grid-template-columns:1fr 1fr}
+  .net{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.loader svg *{stroke-dashoffset:0}}
+</style>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <svg viewBox="0 0 520 300">
+    <line x1="10" y1="250" x2="510" y2="250"/>
+    <path class="g2" d="M70 250 V130 H330 V250"/>
+    <path class="g2" d="M40 128 H420 V138 H40 Z"/>
+    <path class="g3" d="M330 250 V160 H450 V250"/>
+    <path class="g3" d="M110 250 V180 H190 V250 M230 210 H300 M150 180 V250"/>
+    <path class="g4" d="M200 128 V70 H360 V128 M220 70 V60 H340 V70"/>
+    <path class="g4" d="M350 250 L350 230 L370 230 L370 210 L390 210 L390 190 L410 190 L410 170 L430 170"/>
+    <line class="sun" x1="500" y1="20" x2="180" y2="250"/>
+  </svg>
+  <div class="loader-cap"><span>Inès Marzouki · Architect</span><span>Section A–A · 1 : 200</span></div>
+</div>
+<div class="curtain" id="curtain" aria-hidden="true"><div class="curtain-in"><span class="curtain-code" id="curtainCode">A-01</span><span class="curtain-label" id="curtainLabel">Index</span></div></div>
+<div class="xh" id="xh" aria-hidden="true"></div>
+<div class="xh-c" id="xhc" aria-hidden="true"></div>
+
+<header class="nav wrap" id="nav">
+  <a href="#home" class="brand" aria-label="Inès Marzouki, Architect, home"><span class="mono-gram">IM</span><span><b>Inès Marzouki</b><small>Architect · Tunis</small></span></a>
+  <nav class="nav-links" aria-label="Primary" id="navLinks"></nav>
+  <div class="nav-right"><span class="avail"><i></i>Open Jan 2027</span><button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span id="menuLabel">Menu</span></button></div>
+</header>
+<div class="menu wrap" id="menu" aria-hidden="true">
+  <ul class="menu-list" id="menuList"></ul>
+  <div><span class="avail"><i></i>Taking commissions from January 2027</span><p class="mono" style="margin-top:14px;color:var(--graphite)">hello@inesmarzouki.com · +216 98 214 530</p></div>
+</div>
+
+<main id="app"></main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+"use strict";
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>Array.from(c.querySelectorAll(s));
+const REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const G=()=>!!window.gsap && !REDUCE;
+const ST=()=>G() && !!window.ScrollTrigger;
+const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1800&q=80`;
+const L=t=>`<span class="ln"><span>${t}</span></span>`;
+const words=t=>t.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+
+/* =================== CONTENT =================== */
+const PROJECTS=[
+{slug:'villa-solene',title:'Villa Solène',category:'Luxury Residential',group:'Residential',location:'Hammamet',country:'Tunisia',year:2024,coords:'36.40° N, 10.61° E',area:'820 m²',site:'4,200 m²',client:'Private family',status:'Completed',team:'Lead architect, full service',
+ short:'Limestone pavilions stepping toward the Gulf of Hammamet, held together by a single 42-metre reflecting pool.',
+ lead:'A house conceived as a sequence of thresholds between shade and the Mediterranean light.',
+ concept:['Villa Solène is organised as five limestone pavilions set along an east–west spine. Each pavilion has one task: arriving, gathering, cooking, resting, bathing. The gaps between them are planted courts that pull sea air through the house in summer.','A single concrete roof plate, 1.2 metres deep at the edge, floats over the whole composition. It shades the glazing from the high summer sun and admits the low winter light deep into the living spaces.'],
+ quote:'We wanted the sea to be something you discover, not something you are shown.',
+ philosophy:'The approach from the road is deliberately enclosed: a lime-washed wall, a fig tree, a narrow door. Only after the entrance court does the house open, and then completely, to a 42-metre pool that aligns with the horizon line.',
+ details:[['Structure','Reinforced concrete frame, load-bearing limestone walls'],['Envelope','Kadhel limestone, 60 cm thick with lime render'],['Glazing','Minimal steel frames, 3.4 m clear height'],['Climate','Cross-ventilation courts, no mechanical cooling in living areas']],
+ materials:[['Kadhel limestone','#DCD3C3'],['Lime plaster','#EFEAE0'],['Iroko','#8A5A3B'],['Patinated bronze','#5E4E3A']],
+ hero:{k:'villa',s:11,u:'1613490493576-7fde63acd811',alt:'White limestone villa with a long reflecting pool at dusk'},
+ gallery:[{k:'villa',s:12,u:'1600596542815-ffad4c1539a9',alt:'Pavilion facade and pool terrace'},{k:'interior',s:13,u:'1600210492486-724fe5c67fb0',alt:'Living room with low furniture and sea light'},{k:'detail',s:14,u:'1600607687939-ce8a6c25118c',alt:'Light and shadow on lime-washed wall'},{k:'coastal',s:15,u:'1564013799919-ab600027ffc6',alt:'Pool garden facing the gulf'}],
+ caps:['Arrival court, late afternoon','Living pavilion, west light','Lime render and roof shadow','Pool garden toward the gulf'],
+ plan:{w:36,h:20,rooms:[['Entry court',0,6,6,8,1],['Living',6,0,12,12],['Dining',18,0,8,7],['Kitchen',18,7,8,5],['Master suite',26,0,10,8],['Bath',26,8,5,4],['Dressing',31,8,5,4],['Pool terrace',6,12,30,8,1]]}},
+{slug:'the-concrete-house',title:'The Concrete House',category:'Contemporary Residential',group:'Residential',location:'Lyon',country:'France',year:2023,coords:'45.76° N, 4.83° E',area:'410 m²',site:'1,150 m²',client:'Private',status:'Completed',team:'Project architect, with Morel & Associés',
+ short:'A board-formed concrete house that cantilevers over a sloping garden in the Monts d’Or.',
+ lead:'One material, poured in a single season, carrying every structural and spatial decision.',
+ concept:['The house is cast from a single concrete mix with a pale limestone aggregate. Rough-sawn cedar boards, 25 mm wide, give the walls a fine horizontal grain that records the order in which each lift was poured.','The upper floor cantilevers 7.5 metres toward the valley, creating a covered terrace below. A narrow vertical slot cuts through both floors and marks the stair, bringing a blade of light to the centre of the plan.'],
+ quote:'Concrete is honest when you let it keep the memory of the wood that shaped it.',
+ philosophy:'Nothing is applied. The walls are the finish, the ceilings are the structure and the floors are polished screed. Warmth comes from oak joinery and from the way the surfaces take the light through the day.',
+ details:[['Structure','Board-formed in-situ concrete, 7.5 m post-tensioned cantilever'],['Formwork','Rough-sawn cedar, 25 mm boards'],['Insulation','Internal, 160 mm wood fibre'],['Energy','Ground-source heat pump, thermal mass strategy']],
+ materials:[['Board-formed concrete','#A8A49C'],['Polished screed','#C9C4BA'],['Smoked oak','#5B4A3A'],['Blackened steel','#2E2D2A']],
+ hero:{k:'concrete',s:21,u:'1511818966892-d7d671e672a2',alt:'Board-formed concrete house with deep cantilever'},
+ gallery:[{k:'concrete',s:22,u:'1486718448742-163732cd1544',alt:'Concrete volumes in raking light'},{k:'stair',s:23,u:'1600566753190-17f0baa2a6c3',alt:'Concrete stair under a roof light'},{k:'interior',s:24,u:'1600585154526-990dced4db0d',alt:'Open living space with concrete walls'},{k:'detail',s:25,u:'1487958449943-2429e8be8625',alt:'Formwork texture detail'}],
+ caps:['Garden elevation','Stair slot, midday','Living level','Cedar board imprint'],
+ plan:{w:24,h:16,rooms:[['Entry',0,0,5,6],['Living',5,0,11,10],['Kitchen',16,0,8,6],['Study',16,6,8,4],['Court',0,6,5,10,1],['Bedroom',5,10,8,6],['Bedroom',13,10,6,6],['Bath',19,10,5,6]]}},
+{slug:'maison-dor',title:'Maison d’Or',category:'Interior Architecture',group:'Interiors',location:'Paris 7e',country:'France',year:2025,coords:'48.85° N, 2.32° E',area:'265 m²',site:'Fourth floor, 1882 building',client:'Private collector',status:'Completed',team:'Interior architect, full service',
+ short:'A Haussmann apartment reworked around a collection of twentieth-century art, with brass, plaster and walnut.',
+ lead:'Restoring the rhythm of a Haussmann enfilade while making room for a contemporary collection.',
+ concept:['Later partitions were removed to recover the original enfilade of salon, dining room and library along the boulevard. The mouldings were restored by hand; new walls are smooth lime plaster, so old and new remain legible.','A single brushed-brass line runs through the apartment at picture-rail height. It carries the gallery lighting and ties the rooms together without competing with the work on the walls.'],
+ quote:'The apartment should feel as if it has always looked like this, and has only just been understood.',
+ philosophy:'Colour is drawn from the collection itself: ochre, bone and a deep walnut. Furniture is low and sparse so that the proportions of the rooms, 3.6 metres high, can be read again.',
+ details:[['Scope','Full interior renovation and furniture curation'],['Walls','Tadelakt-finish lime plaster, restored cornices'],['Floors','Original oak parquet, re-laid point de Hongrie'],['Lighting','Integrated brass gallery rail, 2700 K']],
+ materials:[['Brushed brass','#B08D57'],['Lime plaster','#E8E1D4'],['Walnut','#4F3726'],['Arabescato marble','#E4E1DB']],
+ hero:{k:'interior',s:31,u:'1618221195710-dd6b41faaea6',alt:'Parisian salon with plaster walls and low furniture'},
+ gallery:[{k:'interior',s:32,u:'1616594039964-ae9021a400a0',alt:'Dining room with walnut table'},{k:'detail',s:33,u:'1600607687644-c7171b42498f',alt:'Brass rail and plaster detail'},{k:'interior',s:34,u:'1505691938895-1758d7feb511',alt:'Bedroom with linen and morning light'},{k:'interior',s:35,u:'1600573472550-8090b5e0745e',alt:'Kitchen in walnut and marble'}],
+ caps:['Salle à manger','Brass gallery rail','Main bedroom','Kitchen, walnut and marble'],
+ plan:{w:22,h:14,rooms:[['Salon',0,0,9,8],['Dining',9,0,7,8],['Kitchen',16,0,6,5],['Library',16,5,6,3],['Gallery',0,8,22,2],['Bedroom',0,10,8,4],['Bath',8,10,5,4],['Dressing',13,10,4,4],['Bedroom',17,10,5,4]]}},
+{slug:'coastal-residence',title:'Coastal Residence',category:'Residential',group:'Residential',location:'Kefalonia',country:'Greece',year:2022,coords:'38.18° N, 20.49° E',area:'540 m²',site:'7,800 m² hillside',client:'Private',status:'Completed',team:'Design architect, local architect of record',
+ short:'Three terraces cut into an Ionian hillside, each roof becoming the garden of the level above.',
+ lead:'A house that follows the contour lines and almost disappears into the slope.',
+ concept:['The building is set into the hill as three stepped terraces. Each roof is planted with local thyme and lentisk and becomes the outdoor room of the level above, so from the road the house reads as landscape.','Deep window reveals frame the sea in horizontal bands and keep the rooms cool. Stone excavated from the site was used for the retaining walls and the floors of the outdoor rooms.'],
+ quote:'On a hillside like this, the most generous gesture is to build less than you could.',
+ philosophy:'Every room has two aspects: the sea to the west and a sheltered courtyard dug into the hill to the east. Afternoon wind from the sea passes straight through the plan.',
+ details:[['Structure','Concrete retaining structure, local stone cladding'],['Roofs','Extensive green roofs, 300 mm substrate'],['Water','Rainwater cistern, 120 m³'],['Openings','Timber sliding screens in deep reveals']],
+ materials:[['Ionian limestone','#D8CFC0'],['White lime render','#F2EEE6'],['Chestnut','#6E4F35'],['Terrazzo','#CFC8BC']],
+ hero:{k:'coastal',s:41,u:'1512917774080-9991f1c4c750',alt:'White terraced house on a hillside above the sea'},
+ gallery:[{k:'coastal',s:42,u:'1600047509807-ba8f99d2cdde',alt:'Terraces and sea horizon'},{k:'villa',s:43,u:'1600566753086-00f18fb6b3ea',alt:'Lower level and pool deck'},{k:'interior',s:44,u:'1502005229762-cf1b2da7c5d6',alt:'Living room framed toward the sea'},{k:'detail',s:45,u:'1449844908441-8829872d2607',alt:'Stone wall and planted roof edge'}],
+ caps:['Upper terrace at sunset','Pool deck','Living room, west reveal','Stone retaining wall'],
+ plan:{w:30,h:18,rooms:[['Upper terrace',0,0,30,4,1],['Living',0,4,14,8],['Kitchen',14,4,7,5],['Dining',14,9,7,3],['Bedroom',21,4,9,4],['Bedroom',21,8,9,4],['Pool deck',0,12,30,6,1]]}},
+{slug:'the-atelier',title:'The Atelier',category:'Commercial',group:'Commercial',location:'Les Berges du Lac, Tunis',country:'Tunisia',year:2023,coords:'36.83° N, 10.23° E',area:'380 m²',site:'720 m²',client:'Maison Kahla, furniture',status:'Completed',team:'Lead architect, full service',
+ short:'A showroom and workshop for a Tunisian furniture house, screened by 32 precast concrete fins.',
+ lead:'A workplace where making and showing happen under one roof and in the same light.',
+ concept:['The building wraps a planted courtyard. Showroom and workshop face each other across it, so clients see furniture being made while they choose it.','The street facade is a screen of 32 precast concrete fins, each 3.8 metres tall and turned to cut out the low western sun. Behind the screen the glazing is clear, and the depth of the fins changes the facade from solid to open as you walk past.'],
+ quote:'A showroom should feel like a workshop that has been tidied for a moment.',
+ philosophy:'Materials are those the client works with: oak, walnut, cane, wool. The building gives them a calm, neutral frame of concrete and white-washed brick.',
+ details:[['Structure','Steel frame, precast concrete fin screen'],['Facade','32 fins, 180 × 600 mm, 3.8 m tall'],['Courtyard','Olive trees, gravel, rainwater basin'],['Daylight','North-light roof over workshop']],
+ materials:[['Precast concrete','#CFC8BC'],['White-washed brick','#ECE6DC'],['Natural oak','#B08A60'],['Terracotta tile','#B5735A']],
+ hero:{k:'atelier',s:51,u:'1518005020951-eccb494ad742',alt:'Facade of vertical concrete fins'},
+ gallery:[{k:'atelier',s:52,u:'1600607688969-a5bfcd646154',alt:'Fin screen in raking light'},{k:'interior',s:53,u:'1600566752355-35792bedcfea',alt:'Showroom with furniture'},{k:'detail',s:54,u:'1523217582562-09d0def993a6',alt:'Shadows of fins on floor'},{k:'concrete',s:55,u:'1505843513577-22bb7d21e455',alt:'Courtyard elevation'}],
+ caps:['Street facade','Fin screen, 17:00','Showroom','Courtyard elevation'],
+ plan:{w:26,h:18,rooms:[['Showroom',0,0,12,10],['Office',12,0,5,5],['Meeting',12,5,5,5],['Workshop',17,0,9,10],['Store',0,10,8,8],['Courtyard',8,10,18,8,1]]}},
+{slug:'horizon-retreat',title:'Horizon Retreat',category:'Hospitality',group:'Hospitality',location:'Agafay Desert',country:'Morocco',year:2025,coords:'31.46° N, 8.18° W',area:'640 m² (6 suites)',site:'6 ha',client:'Horizon Hospitality Group',status:'Completed',team:'Concept & interiors, with the group’s architects',
+ short:'Six rammed-earth suites in the stone desert south of Marrakech, facing the Atlas mountains.',
+ lead:'A retreat built from the ground it stands on, oriented entirely toward the Atlas.',
+ concept:['The walls are rammed earth from the site, compacted in 15 cm layers that show as fine horizontal strata. Their thickness, 65 cm, keeps the suites cool through the day and releases warmth at night.','Six suites are arranged in a shallow arc so that each faces the Atlas without overlooking another. Arched openings of different depths frame the mountains and cast long shadows across the courts at sunset.'],
+ quote:'In the desert, shade is the first luxury and silence is the second.',
+ philosophy:'Interiors are made by local craftspeople: tadelakt bathrooms, hand-woven wool, cedar ceilings. The architecture stays quiet so the landscape can carry the experience.',
+ details:[['Structure','Rammed earth, 65 cm, stabilised with 4% lime'],['Roofs','Cedar joists, reed mat, earth topping'],['Water','Greywater recycling for gardens'],['Energy','Solar field, 220 kWp']],
+ materials:[['Rammed earth','#B8875C'],['Tadelakt','#D9BFA0'],['Atlas cedar','#7A5236'],['Hand-woven wool','#E7DCCB']],
+ hero:{k:'retreat',s:61,u:'1520250497591-112f2f40a3f4',alt:'Earth-walled retreat with pool at sunset'},
+ gallery:[{k:'retreat',s:62,u:'1566073771259-6a8506099945',alt:'Arched openings and courtyard'},{k:'interior',s:63,u:'1582268611958-ebfd161ef9cf',alt:'Suite interior with tadelakt'},{k:'detail',s:64,u:'1600210491892-03d54c0aaf87',alt:'Rammed earth strata'},{k:'retreat',s:65,u:'1600585154340-be6161a56a0c',alt:'Pool garden facing the Atlas'}],
+ caps:['Suite court at sunset','Arcade toward the Atlas','Suite interior','Pool garden'],
+ plan:{w:40,h:22,rooms:[['Arrival court',0,6,8,10,1],['Lounge',8,0,8,6],['Lobby',8,6,8,10],['Restaurant',16,0,14,10],['Hammam',16,10,7,6],['Spa',23,10,7,6],['Suite',30,0,10,8],['Suite',30,8,10,8],['Pool garden',8,16,32,6,1]]}}
+];
+const SERVICES=[
+ {id:'consultation',name:'Site Consultation',d:'A half-day visit to your land or building. I study the site, the light and the regulations with you, then send a written note on what is possible and what it might cost.',scope:['Site & orientation study','Zoning & permit check','First spatial ideas, sketched on site','Written feasibility note','Indicative budget range','Next-step plan'],scale:'From 450 TND · €140',img:{k:'detail',s:71,u:'1600607687939-ce8a6c25118c',alt:'Light on a lime-washed wall'}},
+ {id:'concept',name:'Concept Design',d:'Two or three design directions for your project, drawn and modelled so you can understand the spaces before committing to the full project.',scope:['Brief workshop','Sketches & massing models','Plans and sections','Daylight study','3D images of the chosen option','Cost estimate'],scale:'From 4,500 TND · €1,400',img:{k:'concrete',s:72,u:'1487958449943-2429e8be8625',alt:'Concrete volumes in raking light'}},
+ {id:'full-service',name:'Full Architectural Service',d:'I take your house or building from first sketch to handover: design, permit, construction drawings, contractor selection and weekly site supervision.',scope:['Concept to permit','Construction documents','Engineer coordination','Contractor tender','Weekly site visits','Handover & snag list'],scale:'8 – 12% of construction cost',img:{k:'villa',s:73,u:'1600596542815-ffad4c1539a9',alt:'Contemporary villa'}},
+ {id:'interiors',name:'Interior Architecture',d:'Interiors designed with the same care as the building: layout, joinery, materials, lighting and furniture, made with craftsmen I know and trust.',scope:['Space planning','Bespoke joinery drawings','Materials & lighting','Furniture selection','Craftsmen coordination','Styling for photography'],scale:'From 120 TND / m²',img:{k:'interior',s:74,u:'1618221195710-dd6b41faaea6',alt:'Interior with plaster walls'}},
+ {id:'renovation',name:'Renovation & Restoration',d:'Medina houses, 1930s villas and apartments. I repair what matters, remove what does not, and add only what the building can carry.',scope:['Measured survey','Condition report','Heritage permits','Tadelakt, lime & zellige','Services upgrade','Small extensions'],scale:'Quoted per project',img:{k:'stair',s:75,u:'1600566753190-17f0baa2a6c3',alt:'Stair under a roof light'}},
+ {id:'for-studios',name:'Freelance Support for Studios',d:'Architecture firms and developers hire me for peaks in their workload: permit sets, detail drawings, competition entries and photoreal visualisations.',scope:['Permit drawing sets','Construction details','Revit & Rhino modelling','Photoreal renders','Competition boards','Remote or on site'],scale:'Day rate from 380 TND · €120',img:{k:'atelier',s:76,u:'1518005020951-eccb494ad742',alt:'Facade of concrete fins'}}
+];
+const PAGES={home:'Index',work:'Work',about:'About',services:'Services',contact:'Contact'};
+const META={
+ home:['Inès Marzouki — Independent Architect, Tunis','Inès Marzouki is an independent architect in Tunis designing houses, interiors and renovations across Tunisia and the Mediterranean.'],
+ work:['Work — Inès Marzouki, Architect','Selected houses, interiors and small buildings by architect Inès Marzouki.'],
+ about:['About — Inès Marzouki, Architect','Background, approach, experience and collaborators of independent architect Inès Marzouki.'],
+ services:['Services & Fees — Inès Marzouki, Architect','Site consultations, concept design, full architectural service, interiors, renovation and freelance support for studios.'],
+ contact:['Contact — Inès Marzouki, Architect','Start a project or book a free 20-minute call with architect Inès Marzouki in Tunis.']
+};
+
+/* =================== GENERATED ARCHITECTURAL STUDIES (image fallback) =================== */
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+let NOISE=null;
+function grain(x,W,H){
+  if(!NOISE){NOISE=document.createElement('canvas');NOISE.width=NOISE.height=160;const n=NOISE.getContext('2d'),d=n.createImageData(160,160);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=20}n.putImageData(d,0,0)}
+  x.fillStyle=x.createPattern(NOISE,'repeat');x.fillRect(0,0,W,H);
+  const v=x.createRadialGradient(W/2,H/2,Math.min(W,H)*.35,W/2,H/2,Math.max(W,H)*.75);v.addColorStop(0,'rgba(23,23,23,0)');v.addColorStop(1,'rgba(23,23,23,.22)');x.fillStyle=v;x.fillRect(0,0,W,H);
+}
+const SCENES={
+ villa(x,W,H,{R,Gr,poly,j}){
+  const gy=.68+j(.03);
+  R(0,0,1,gy,Gr(0,0,0,gy,[[0,'#c6bdaf'],[1,'#ece6db']]));
+  R(0,gy,1,1-gy,Gr(0,gy,0,1,[[0,'#d6cab7'],[1,'#b9ab95']]));
+  const sl=.36+j(.03),a=.08+j(.03),b=.9+j(.02),uv=.46+j(.05);
+  R(uv,sl-.14,.3,.14,Gr(uv,0,uv+.3,0,[[0,'#f4efe7'],[1,'#e0d7ca']]));
+  R(uv,sl-.14,.3,.012,'#fbf8f2');
+  R(a+.02,sl+.03,.28,gy-sl-.03,Gr(a,0,a+.3,0,[[0,'#f3eee5'],[1,'#ddd3c4']]));
+  const g0=a+.3,gw=b-g0-.08;
+  R(g0,sl+.03,gw,gy-sl-.03,Gr(0,sl,0,gy,[[0,'#3a3a37'],[.55,'#22221f'],[1,'#4a4842']]));
+  for(let i=1;i<6;i++)R(g0+gw*i/6,sl+.03,.0022,gy-sl-.03,'rgba(245,243,238,.12)');
+  poly([[g0+.06,sl+.03],[g0+.13,sl+.03],[g0+.07,gy],[g0,gy]],'rgba(255,255,255,.05)');
+  R(b-.08,sl+.03,.08,gy-sl-.03,Gr(0,sl,0,gy,[[0,'#e7dfd2'],[1,'#d3c8b8']]));
+  R(a,sl,b-a+.03,.032,'#f7f3ec');R(a,sl+.032,b-a+.03,.005,'rgba(23,23,23,.3)');
+  R(a+.02,sl+.037,b-a-.02,.07,Gr(0,sl+.037,0,sl+.107,[[0,'rgba(23,23,23,.34)'],[1,'rgba(23,23,23,0)']]));
+  const py=gy+.07;R(.04,py-.01,.92,.01,'#efe8dc');R(.04,py,.92,.14,Gr(0,py,0,py+.14,[[0,'#56625f'],[1,'#8c9792']]));
+  R(g0,py,gw,.09,'rgba(23,23,23,.22)');R(a+.02,py,.28,.08,'rgba(245,243,238,.16)');
+  poly([[b+.03,gy],[b+.09,gy+.05],[a+.07,gy+.05],[a+.02,gy]],'rgba(23,23,23,.12)');
+ },
+ concrete(x,W,H,{R,Gr,poly,j}){
+  const gy=.8+j(.02),top=.24+j(.03),m0=.2+j(.03);
+  R(0,0,1,gy,Gr(0,0,0,gy,[[0,'#cbc7c0'],[1,'#e7e3dc']]));
+  R(0,gy,1,1-gy,Gr(0,gy,0,1,[[0,'#a7a197'],[1,'#8a847a']]));
+  R(m0,top+.16,.88-m0,gy-top-.16,Gr(m0,0,.88,0,[[0,'#b6b1a8'],[1,'#98938a']]));
+  R(.06,top,.56,.17,Gr(0,top,0,top+.17,[[0,'#c4bfb6'],[1,'#a9a49b']]));
+  for(let yy=top;yy<gy;yy+=.022)R(.06,yy,.82,.0016,'rgba(23,23,23,.07)');
+  R(m0,top+.17,.42-(m0-.2),.08,Gr(0,top+.17,0,top+.25,[[0,'rgba(23,23,23,.4)'],[1,'rgba(23,23,23,0)']]));
+  R(.66,top+.17,.036,gy-top-.17,'#22211f');
+  R(.3,.56,.2,gy-.56,Gr(0,.56,0,gy,[[0,'#1c1c1a'],[1,'#3b3934']]));
+  R(0,0,1,gy,Gr(0,0,1,1,[[0,'rgba(255,255,255,.1)'],[1,'rgba(0,0,0,.1)']]));
+  poly([[.88,gy],[.98,gy+.07],[.3,gy+.07],[.2,gy]],'rgba(23,23,23,.2)');
+ },
+ interior(x,W,H,{R,Gr,poly,j}){
+  const fy=.72+j(.02),wx=.1+j(.03);
+  R(0,0,1,fy,Gr(0,0,1,0,[[0,'#e9e3d8'],[1,'#d2c9ba']]));
+  R(0,0,1,.07,'#cbc2b4');
+  R(0,fy,1,1-fy,Gr(0,fy,0,1,[[0,'#b7a994'],[1,'#968874']]));
+  R(wx,.16,.22,fy-.16,'#faf7f0');R(wx+.105,.16,.006,fy-.16,'#cfc6b8');
+  poly([[wx,fy],[wx+.22,fy],[wx+.64,1],[wx+.22,1]],'rgba(255,250,240,.42)');
+  const rg=x.createRadialGradient((wx+.11)*W,.45*H,0,(wx+.11)*W,.45*H,.55*W);rg.addColorStop(0,'rgba(255,252,245,.35)');rg.addColorStop(1,'rgba(255,252,245,0)');x.fillStyle=rg;x.fillRect(0,0,W,fy*H);
+  R(.5,fy-.11,.38,.11,Gr(0,fy-.11,0,fy,[[0,'#ddd4c6'],[1,'#c2b7a6']]));R(.5,fy-.11,.38,.01,'#f0eae0');
+  R(.5,fy,.4,.03,'rgba(23,23,23,.22)');
+  R(.62,fy-.21,.05,.1,'#3d362f');R(.71,fy-.165,.035,.055,'#6d6256');
+  R(.88,0,.12,fy,'rgba(23,23,23,.12)');
+ },
+ coastal(x,W,H,{R,Gr,poly,j}){
+  const hz=.44+j(.03);
+  R(0,0,1,hz,Gr(0,0,0,hz,[[0,'#c9cfcf'],[1,'#ece9e2']]));
+  R(0,hz,1,.22,Gr(0,hz,0,hz+.22,[[0,'#8a989c'],[1,'#66767b']]));
+  R(0,hz,1,.003,'rgba(255,255,255,.45)');
+  poly([[0,hz+.2],[1,hz+.05],[1,1],[0,1]],Gr(0,.5,0,1,[[0,'#cbbfa9'],[1,'#a6967b']]));
+  [[.06,.34,.34,.22],[.36,.43,.32,.17],[.62,.52,.32,.15]].forEach(([sx,sy,sw,sh])=>{
+   sy+=hz-.44;
+   R(sx,sy,sw,sh,Gr(sx,0,sx+sw,0,[[0,'#f6f2ea'],[1,'#ded5c7']]));R(sx,sy,sw,.012,'#fcfaf5');
+   R(sx+sw*.14,sy+sh*.36,sw*.52,sh*.5,'#2b2b28');R(sx+sw*.14,sy+sh*.36,sw*.52,sh*.09,'rgba(23,23,23,.45)');
+   poly([[sx+sw,sy+.012],[sx+sw+.03,sy+.04],[sx+sw+.03,sy+sh+.02],[sx+sw,sy+sh]],'rgba(23,23,23,.15)');
+  });
+ },
+ atelier(x,W,H,{R,Gr,poly}){
+  const top=.14,bot=.84,n=16;
+  R(0,0,1,1,Gr(0,0,0,1,[[0,'#d8d4cc'],[1,'#c6c0b6']]));
+  R(.04,top,.92,bot-top,'#33322e');R(.04,top,.92,.06,'#e6e0d5');
+  for(let i=0;i<n;i++){const fx=.06+i*(.88/n);R(fx,top+.06,.02,bot-top-.06,Gr(fx,0,fx+.02,0,[[0,'#f1ece3'],[1,'#d6cec1']]));R(fx+.02,top+.06,.017,bot-top-.06,'rgba(23,23,23,.4)')}
+  R(.04,top+.06,.92,.035,'rgba(23,23,23,.32)');
+  R(0,bot,1,1-bot,Gr(0,bot,0,1,[[0,'#aba499'],[1,'#8c857a']]));R(.04,bot,.92,.01,'#ddd6ca');
+  poly([[.04,bot+.01],[.96,bot+.01],[.99,bot+.07],[.08,bot+.07]],'rgba(23,23,23,.15)');
+ },
+ retreat(x,W,H,{R,Gr,poly}){
+  R(0,0,1,.6,Gr(0,0,0,.6,[[0,'#d6bf9e'],[1,'#f1e5d2']]));
+  poly([[0,.58],[.25,.53],[.5,.56],[.8,.5],[1,.55],[1,.62],[0,.62]],'#c9a37c');
+  R(0,.6,1,.4,Gr(0,.6,0,1,[[0,'#c39669'],[1,'#a2764e']]));
+  const wy=.34,wb=.74;
+  R(.1,wy,.8,wb-wy,Gr(.1,0,.9,0,[[0,'#cb9c6f'],[1,'#a77950']]));
+  for(let yy=wy+.02;yy<wb;yy+=.028)R(.1,yy,.8,.0022,'rgba(80,45,20,.13)');
+  R(.1,wy,.8,.016,'#d8ae83');
+  [.17,.4,.63].forEach(ax=>{const aw=.12*W,ah=.27*H,r=aw/2,x0=ax*W,yb=wb*H,yt=yb-ah+r;x.beginPath();x.moveTo(x0,yb);x.lineTo(x0,yt);x.arc(x0+r,yt,r,Math.PI,0);x.lineTo(x0+aw,yb);x.closePath();x.fillStyle='#3a281b';x.fill()});
+  poly([[.1,wb],[.9,wb],[1,wb+.1],[.22,wb+.1]],'rgba(60,35,15,.22)');
+  R(.15,.85,.7,.06,Gr(0,.85,0,.91,[[0,'#6c7972'],[1,'#8c978e']]));R(.15,.845,.7,.006,'#e6d6bf');
+ },
+ detail(x,W,H,{R,Gr,poly,j}){
+  const e=.68+j(.05);
+  R(0,0,1,1,Gr(0,0,1,1,[[0,'#e3ddd2'],[1,'#cdc5b8']]));
+  R(e,0,1-e,1,Gr(e,0,1,0,[[0,'#b6aea1'],[1,'#a19a8d']]));
+  for(let i=-6;i<14;i++){const o=i*.09;poly([[o,0],[o+.035,0],[o+.535,1],[o+.5,1]],'rgba(23,23,23,.12)')}
+  R(e,0,.004,1,'rgba(255,255,255,.35)');
+  R(0,.87,1,.13,'rgba(23,23,23,.08)');
+ },
+ stair(x,W,H,{R,Gr,poly}){
+  R(0,0,1,1,Gr(0,0,0,1,[[0,'#d4cfc6'],[1,'#bdb7ac']]));
+  for(let i=0;i<9;i++){const sx=.12+i*.085,sy=.86-i*.08;R(sx,sy,1-sx,.012,'#ece7de');R(sx,sy+.012,1-sx,.068,Gr(0,sy,0,sy+.08,[[0,'#9d978d'],[1,'#b4aea4']]))}
+  R(0,0,.12,1,'#a6a096');
+  poly([[.12,0],[.5,0],[.12,.62]],'rgba(255,255,255,.12)');
+ }
+};
+const SCACHE=new Map();
+function makeScene(kind,seed,W,H){
+  const key=kind+seed+W+'x'+H; if(SCACHE.has(key))return SCACHE.get(key);
+  const p=new Promise(res=>{
+    const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),r=rng(seed*7919+kind.length);
+    const j=(v=.04)=>(r()-.5)*2*v;
+    const R=(px,py,pw,ph,f)=>{x.fillStyle=f;x.fillRect(px*W,py*H,pw*W,ph*H)};
+    const Gr=(x0,y0,x1,y1,st)=>{const g=x.createLinearGradient(x0*W,y0*H,x1*W,y1*H);st.forEach(s=>g.addColorStop(s[0],s[1]));return g};
+    const poly=(pts,f)=>{x.beginPath();pts.forEach((p,i)=>x[i?'lineTo':'moveTo'](p[0]*W,p[1]*H));x.closePath();x.fillStyle=f;x.fill()};
+    try{(SCENES[kind]||SCENES.detail)(x,W,H,{R,Gr,poly,j,r});grain(x,W,H)}catch(e){x.fillStyle='#D9D2C6';x.fillRect(0,0,W,H)}
+    if(c.toBlob)c.toBlob(b=>res(b?URL.createObjectURL(b):c.toDataURL('image/jpeg',.86)),'image/jpeg',.86);else res(c.toDataURL('image/jpeg',.86));
+  });
+  SCACHE.set(key,p);return p;
+}
+function media(im,cls='',o={}){
+  return `<div class="media ${cls}" ${o.noReveal?'':'data-reveal'}><div class="media-in" ${o.speed?`data-speed="${o.speed}"`:''}><div class="media-z" data-k="${im.k}" data-s="${im.s}"><img src="${U(im.u)}" alt="${im.alt}" loading="${o.eager?'eager':'lazy'}" decoding="async" data-ph></div></div></div>`;
+}
+let io=null;
+function paintEl(el){
+  if(el.dataset.done)return;el.dataset.done='1';
+  const r=el.getBoundingClientRect(),port=r.height>r.width*1.05;
+  makeScene(el.dataset.k,+el.dataset.s,port?1000:1600,port?1300:1050).then(u=>{el.style.backgroundImage=`url(${u})`});
+}
+function hydrate(root){
+  const zs=$$('.media-z[data-k]',root);
+  let i=0;const next=()=>{if(i>=zs.length)return;paintEl(zs[i++]);setTimeout(next,i<3?0:30)};next();
+  $$('img[data-ph]',root).forEach(img=>{
+    const ok=()=>img.classList.add('ok'), bad=()=>img.remove();
+    if(img.complete){img.naturalWidth?ok():bad()}else{img.addEventListener('load',ok,{once:true});img.addEventListener('error',bad,{once:true})}
+  });
+}
+
+/* =================== PLAN DRAWING =================== */
+function planSVG(p){
+  const {w,h,rooms}=p.plan,pad=2.4,sb=Math.min(10,Math.floor(w/3)),vh=h+pad*2+3.2;
+  let s=`<svg viewBox="${-pad} ${-pad} ${w+pad*2} ${vh}" role="img" aria-label="Ground floor plan of ${p.title}" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, system-ui, sans-serif">`;
+  s+=`<defs><pattern id="hatch-${p.slug}" width=".6" height=".6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".6" height=".6" fill="#E8EAE5"/><line x1="0" y1="0" x2="0" y2=".6" stroke="#6B716D" stroke-width=".05"/></pattern></defs>`;
+  rooms.forEach(([n,x,y,rw,rh,o])=>{
+    s+=o?`<rect x="${x}" y="${y}" width="${rw}" height="${rh}" fill="url(#hatch-${p.slug})" stroke="#6B716D" stroke-width="1" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`
+       :`<rect x="${x}" y="${y}" width="${rw}" height="${rh}" fill="#F3F4F0" stroke="#1D2320" stroke-width="2.4" vector-effect="non-scaling-stroke"/>`;
+    const cx=x+rw/2,cy=y+rh/2,fs=Math.min(.62,rw/(n.length*.62));
+    s+=`<text x="${cx}" y="${cy-.15}" text-anchor="middle" font-size="${fs}" letter-spacing=".06" fill="#1D2320">${n.toUpperCase()}</text>`;
+    s+=`<text x="${cx}" y="${cy+.75}" text-anchor="middle" font-size=".5" font-family="DM Mono, monospace" fill="#6B716D">${rw*rh} m²</text>`;
+  });
+  const by=h+1.6;
+  for(let i=0;i<sb;i++)s+=`<rect x="${i}" y="${by}" width="1" height=".28" fill="${i%2?'#F3F4F0':'#1D2320'}" stroke="#1D2320" stroke-width=".04"/>`;
+  [0,Math.floor(sb/2),sb].forEach(v=>s+=`<text x="${v}" y="${by+1}" text-anchor="middle" font-size=".42" font-family="DM Mono, monospace" fill="#6B716D">${v}${v===sb?' m':''}</text>`);
+  const nx=w-.6,ny=h+1.7;
+  s+=`<g transform="translate(${nx} ${ny})"><circle r=".75" fill="none" stroke="#1D2320" stroke-width=".04"/><path d="M0 -.65 L.28 .4 L0 .2 L-.28 .4 Z" fill="#1D2320"/><text y="-.95" text-anchor="middle" font-size=".42" font-family="DM Mono, monospace" fill="#1D2320">N</text></g>`;
+  return s+'</svg>';
+}
+
+
+
+const SHEET=i=>'A-'+(11+i);
+const NAV=[['home','A-01','Index'],['work','A-02','Work'],['about','A-03','About'],['services','A-04','Services'],['contact','A-05','Contact']];
+const DUR={consultation:'Half a day on site',concept:'4 – 6 weeks','full-service':'Sketch to handover',interiors:'3 – 9 months',renovation:'Quoted per project','for-studios':'From 2 days'};
+const dim=t=>`<div class="dim" data-dim><i></i><i></i><span>${t}</span></div>`;
+const kv=rows=>`<dl class="kv">${rows.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
+$('#navLinks').innerHTML=NAV.slice(1).map(([k,c,n])=>`<a href="#${k}" data-k="${k}"><span>${c}</span>${n}</a>`).join('');
+$('#menuList').innerHTML=NAV.map(([k,c,n])=>`<li><a href="#${k}" data-k="${k}">${n}<span>${c}</span></a></li>`).join('');
+
+/* =================== TEMPLATES =================== */
+const footer=()=>`
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <span class="avail"><i></i>Taking commissions from January 2027</span>
+    <h2 class="cta-h" data-lines>${L('Have a site?')}${L('Let’s walk it <em>together.</em>')}</h2>
+    <div class="cta-acts"><a href="#contact" class="btn btn-light">Book a free 20-minute call</a><a href="#services" class="ulink link-light">Services &amp; fees</a></div>
+  </div>
+</section>
+<footer class="foot wrap">
+  <div class="tblock">
+    <div class="tb-cell tb-name"><span class="k">Architect</span><b>Inès Marzouki</b></div>
+    <div class="tb-cell"><span class="k">Studio</span>La Marsa, Tunis<br>Visits by appointment</div>
+    <div class="tb-cell"><span class="k">Contact</span>hello@inesmarzouki.com<br>+216 98 214 530</div>
+    <div class="tb-cell tb-links"><span class="k">Sheets</span>${NAV.map(([k,c,n])=>`<a href="#${k}">${n}</a>`).join('')}</div>
+    <div class="tb-cell"><span class="k">Registration</span>Ordre des Architectes de Tunisie</div>
+    <div class="tb-cell"><span class="k">Drawn by</span>I.M. · © 2026</div>
+    <div class="tb-cell"><span class="k">Scale</span>1 : 1 · 36.8780° N, 10.3247° E</div>
+    <div class="tb-cell"><span class="k">Sheet</span><button type="button" data-top>Back to top ↑</button></div>
+  </div>
+</footer>`;
+
+const hcard=(p,i)=>`<a class="hcard" href="#${p.slug}" draggable="false"><div class="hc-top mono"><span>${SHEET(i)}</span><span>${p.year}</span></div>${media(p.hero,'r-45',{noReveal:1})}<h3 class="hc-t">${p.title}</h3><p class="hc-m">${p.location}, ${p.country} · ${p.category}</p></a>`;
+
+function pageHome(){
+  const p=PROJECTS[0];
+  return `
+<section class="hh wrap">
+  <div class="hh-grid">
+    <div class="hh-txt">
+      <p class="sheet" data-intro-fade>A-01 — Index · Portfolio 2016 – 2026</p>
+      <h1 class="hh-name" data-intro>${L('Inès')}${L('Marzouki')}</h1>
+      <p class="hh-role" data-intro-fade><span>Architect</span><span>Houses · Interiors · Renovation</span><span>Tunis</span></p>
+      <p class="hh-lede" data-intro-fade>I design calm houses shaped by light, climate and craft, and I follow every one of them on site myself, from the first sketch to the last door handle.</p>
+      <div class="hh-acts" data-intro-fade><a href="#work" class="btn">See the work</a><a href="#contact" class="ulink">Book a free call</a></div>
+    </div>
+    <figure class="hh-fig" data-intro-fade>
+      ${dim(p.plan.w+'.00 m')}
+      ${media(p.hero,'r-45',{noReveal:1,eager:1,speed:.35})}
+      <dl class="tb">${[['Project',p.title],['Location',p.location],['Year',p.year],['Scale','1 : 100'],['Drawn','I.M.'],['Sheet','A-01']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="intro2">
+    <p class="sheet">Practice</p>
+    <div>
+      <p class="big-serif"><span class="mk">I work alone, on purpose.</span> The person who draws your house is the person who checks the formwork on site every week, and answers your call <span class="mk">the same day.</span></p>
+      <div class="facts-strip" data-fade>
+        <div><b>10</b><span>Years of practice, independent since 2022</span></div>
+        <div><b>34</b><span>Houses, interiors and renovations built</span></div>
+        <div><b>5</b><span>Countries around the Mediterranean</span></div>
+        <div><b>6</b><span>Projects a year at most</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-b">
+  <div class="wrap sec-head"><h2 class="h2" data-lines>${L('Selected work')}</h2><div class="hs-ctrl"><button type="button" data-hs="-1" aria-label="Previous project">←</button><span class="mono" id="hsCount">01 / 06</span><button type="button" data-hs="1" aria-label="Next project">→</button></div></div>
+  <div class="hs" id="hs" data-cursor>${PROJECTS.map(hcard).join('')}</div>
+  <div class="wrap" style="margin-top:36px"><a href="#work" class="ulink">All projects with drawings</a></div>
+</section>
+
+<section class="wrap sec-b">
+  <div class="d2b-grid">
+    <div class="d2b-txt" data-fade><p class="sheet">From drawing to building</p><h2 class="h2">Every line <em>gets built.</em></h2><p class="body">I draw every plan myself, then stand on site while it becomes stone and lime. On the left, the ground floor of Villa Solène as I drew it in 2022. On the right, the same terrace two years later.</p><a href="#villa-solene" class="ulink">Read the case study</a></div>
+    <figure><div class="plan-box" data-fade>${planSVG(p)}</div><figcaption>Ground floor plan, 2022</figcaption></figure>
+    <figure>${media(p.gallery[0],'r-34',{speed:.4})}<figcaption>Pool terrace, built 2024</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap sec-b">
+  <div class="sec-head"><h2 class="h2" data-lines>${L('Services &amp; <em>fees</em>')}</h2><a href="#services" class="ulink">Full details</a></div>
+  <div class="spec" data-fade><div class="spec-row spec-head"><span>Service</span><span>Starting fee</span><span>Typical duration</span></div>${SERVICES.map(s=>`<a class="spec-row" href="#services"><span class="s-n">${s.name}</span><span class="s-f">${s.scale}</span><span class="s-d">${DUR[s.id]}</span></a>`).join('')}</div>
+</section>`;
+}
+
+function pageWork(){
+  const groups=['All','Residential','Interiors','Commercial','Hospitality'];
+  const cnt=g=>g==='All'?PROJECTS.length:PROJECTS.filter(p=>p.group===g).length;
+  return `
+<section class="ph wrap">
+  <p class="sheet" data-intro-fade>A-02 — Work · Sheets A-11 to A-16</p>
+  <h1 class="ph-t" data-intro>${L('Work')}</h1>
+  <div class="ph-row"><p class="ph-lede" data-intro-fade>Six projects, each shown the way I work on it: the built photograph next to the plan I drew. Some I led alone, others with partner studios. My role is stated on every sheet.</p>
+  <div class="filters" role="group" aria-label="Filter projects" data-intro-fade>${groups.map((g,i)=>`<button type="button" data-filter="${g}" aria-pressed="${i===0}">${g} (${cnt(g)})</button>`).join('')}</div></div>
+</section>
+<section class="wrap sec-b" id="index">${PROJECTS.map((p,i)=>`<article class="sheet-row ${i%2?'rev':''}" data-group="${p.group}">
+  <a href="#${p.slug}" class="sr-img" aria-label="${p.title}">${media(p.hero,'r-32',{speed:.4})}</a>
+  <div class="sr-info">
+    <p class="sheet">${SHEET(i)} · ${p.category}</p>
+    <h2 class="sr-t"><a href="#${p.slug}">${p.title}</a></h2>
+    <p class="body">${p.short}</p>
+    ${kv([['Location',`${p.location}, ${p.country}`],['Year',p.year],['Area',p.area],['My role',p.team]])}
+    <div class="sr-plan">${planSVG(p)}</div>
+    <a href="#${p.slug}" class="ulink" style="justify-self:start">Open sheet ${SHEET(i)}</a>
+  </div></article>`).join('')}</section>`;
+}
+
+function pageProject(p){
+  const i=PROJECTS.indexOf(p),n=PROJECTS.length,pi=(i+n-1)%n,ni=(i+1)%n,prev=PROJECTS[pi],next=PROJECTS[ni],g=p.gallery;
+  return `
+<section class="pp-head wrap">
+  <div class="pp-top" data-intro-fade><span class="sheet">${SHEET(i)} · ${p.category}</span><a href="#work" class="ulink">All work</a></div>
+  <h1 class="pp-t" data-intro>${L(p.title)}</h1>
+  <p class="pp-sub" data-intro-fade>${p.location}, ${p.country} — ${p.year}</p>
+</section>
+<section class="wrap pp-hero" data-intro-fade>
+  ${dim(p.plan.w+'.00 m')}
+  ${media(p.hero,'r-21',{speed:.35,noReveal:1,eager:1})}
+  <dl class="tb tb-wide">${[['Location',p.location],['Coordinates',p.coords],['Year',p.year],['Built area',p.area],['Site',p.site],['Status',p.status],['Client',p.client],['Programme',p.category],['My role',p.team],['Drawn','I.M.'],['Scale','1 : 200'],['Sheet',SHEET(i)]].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+</section>
+<section class="wrap sec pp-concept">
+  <p class="sheet">Concept</p>
+  <div class="pp-concept-in"><p class="big-serif" data-fade>${p.lead}</p><div class="cols2 body" data-fade><p>${p.concept[0]}</p><p>${p.concept[1]}</p></div></div>
+</section>
+<section class="wrap pp-gal">
+  <figure class="g1">${media(g[0],'r-21',{speed:.5})}<figcaption>Fig. 01 — ${p.caps[0]}</figcaption></figure>
+  <figure class="g2">${media(g[1],'r-45')}<figcaption>Fig. 02 — ${p.caps[1]}</figcaption></figure>
+  <figure class="g3">${media(g[2],'r-43')}<figcaption>Fig. 03 — ${p.caps[2]}</figcaption></figure>
+</section>
+<section class="quote-band sec"><div class="wrap"><p class="sheet">Design philosophy</p><blockquote data-fade>“${p.quote}”</blockquote><p class="body" data-fade>${p.philosophy}</p></div></section>
+<section class="wrap sec pp-plans">
+  <figure><div class="plan-box" data-fade>${planSVG(p)}</div><figcaption>Ground floor plan · ${p.area} built · drawn by I.M.</figcaption></figure>
+  <div class="pl-side">
+    <div><p class="sheet" style="margin-bottom:14px">Construction</p>${kv(p.details)}</div>
+    <div><p class="sheet" style="margin-bottom:14px">Material palette</p><div class="swatches">${p.materials.map(([nm,c])=>`<div class="sw"><i style="background:${c}"></i>${nm}<em>${c}</em></div>`).join('')}</div></div>
+  </div>
+</section>
+<section class="wrap pp-last"><figure>${media(g[3],'r-21',{speed:.5})}<figcaption>Fig. 04 — ${p.caps[3]}</figcaption></figure></section>
+<div class="wrap"><nav class="pn" aria-label="More projects">
+  <a href="#${prev.slug}" class="pn-a"><span class="mono">← Previous · ${SHEET(pi)}</span><span class="pn-t">${prev.title}</span></a>
+  <a href="#${next.slug}" class="pn-a pn-r"><span class="mono">Next · ${SHEET(ni)} →</span><span class="pn-t">${next.title}</span></a>
+</nav></div>`;
+}
+
+function pageAbout(){
+  const cv=[['2022 — now','Independent architect','Own practice in La Marsa: houses, interiors and renovation across the Mediterranean.'],['2019 — 2022','Senior architect, Studio Bayt','Residential and hospitality projects in Tunisia and Morocco.'],['2016 — 2019','Project architect, Morel & Associés','Concrete housing and heritage interiors in Lyon.'],['2015 — 2016','Postgraduate studies, ENSA Paris-Belleville','Architecture and heritage.'],['2010 — 2015','Diplôme d’architecte, ENAU Tunis','Thesis on courtyard houses of the Tunis medina.']];
+  const net=[['Structural engineering','BET Structura, Tunis'],['Landscape','Jardins du Cap Bon'],['Lighting design','Lumen Atelier, Paris'],['Stone & lime','Master mason Hédi Ferchichi'],['Joinery','Menuiserie Ben Amor, Nabeul'],['Photography','Commissioned per project']];
+  return `
+<section class="ph wrap">
+  <p class="sheet" data-intro-fade>A-03 — About</p>
+  <h1 class="ph-t" data-intro>${L('Hello,')}${L('I’m <em>Inès.</em>')}</h1>
+</section>
+<section class="wrap sec-b ab-intro">
+  <figure data-intro-fade>${dim('4.20 m')}${media({k:'interior',s:81,u:'1600566752355-35792bedcfea',alt:'The studio in La Marsa'},'r-45',{speed:.35,noReveal:1})}<figcaption>The studio, La Marsa</figcaption></figure>
+  <div class="ab-txt">
+    <p class="big-serif" data-fade>I grew up between the courtyard houses of the Tunis medina and the concrete of contemporary Europe. My work draws on both.</p>
+    <div class="body" data-fade><p>After ten years in studios in Lyon and Tunis, I started my own practice in 2022 so I could stay close to every project. I design houses, interiors and renovations, mostly around the Mediterranean.</p><p>I believe luxury is not what you add to a building. It is the light in a room at five in the afternoon, the weight of a door, the sound of a stone floor. I use few materials and use them fully.</p></div>
+    <span class="sig" data-fade>— Inès</span>
+  </div>
+</section>
+<section class="wrap sec-b">
+  <div class="sec-head"><h2 class="h2" data-lines>${L('How I <em>work</em>')}</h2></div>
+  <div class="ab-how">
+    <div data-fade><h3>On site first</h3><p>I spend time on your land at different hours before drawing anything. My first sketches are sections that follow the sun.</p></div>
+    <div data-fade><h3>No surprises</h3><p>A fixed fee in writing, a shared folder with every drawing, and a short note after each meeting so you always know where things stand.</p></div>
+    <div data-fade><h3>Trusted hands</h3><p>I bring the same engineers and craftsmen onto each project. Their knowledge shapes my details and their work is visible in the result.</p></div>
+  </div>
+</section>
+<section class="wrap sec-b tl-grid">
+  <div><h2 class="h2" data-lines>${L('Experience')}</h2><p class="body" style="margin-top:20px" data-fade>Registered with the Ordre des Architectes de Tunisie. I work in Arabic, French and English.</p></div>
+  <div class="tl">${cv.map(([y,r,d])=>`<div class="tl-item" data-fade><span class="tl-y">${y}</span><div><p class="tl-r">${r}</p><p class="tl-d">${d}</p></div></div>`).join('')}</div>
+</section>
+<section class="wrap sec-b">
+  <div class="sec-head"><h2 class="h2" data-lines>${L('My <em>network</em>')}</h2><p class="body" data-fade style="max-width:40ch">You hire one architect and get a full team, coordinated by me.</p></div>
+  <div class="net" data-fade>${net.map(([a,b])=>`<div><h3>${a}</h3><p>${b}</p></div>`).join('')}</div>
+  <div style="margin-top:48px;display:grid;gap:14px" data-fade><p class="sheet">Tools</p><div class="tags">${['Hand sketching','Physical models','Revit','Rhino','AutoCAD','Enscape','D5 Render','Daylight simulation'].map(t=>`<span>${t}</span>`).join('')}</div></div>
+</section>`;
+}
+
+function pageServices(){
+  const stages=[['First call','A free 20-minute call about your project, budget and timeline. If we are a good fit, I send a fixed-fee proposal.','Within a week'],['Concept','Site study, daylight model and two or three directions, as sketches, models and images.','4 – 6 weeks'],['Development','The chosen design is refined with the engineers. Materials are sampled and costs checked.','6 – 10 weeks'],['Permit & drawings','Permit application, construction drawings and help choosing the contractor.','6 – 10 weeks'],['On site','Weekly site visits to handover, then check-ins at six and twelve months.','Duration of build']];
+  const faq=[['Do you work outside Tunisia?','Yes. I have built in France, Greece, Morocco and Italy. Abroad I work with a local architect of record who signs the permit, while I lead the design and visit the site at key stages.'],['How are fees paid?','In stages tied to the work: usually 20% on signing, then at concept, permit, construction drawings and handover. Every fee is agreed in writing before work starts.'],['Can I hire you only for the interiors?','Yes. Interiors are about a third of my work, including apartments where the architecture is already fixed.'],['What if I want changes after the concept?','Two rounds of revisions are included at each stage. Larger changes of brief are quoted before I start on them, so the decision is always yours.'],['How soon can you start?','I am taking new commissions from January 2027. Site consultations can usually be booked within two weeks.']];
+  return `
+<section class="ph wrap">
+  <p class="sheet" data-intro-fade>A-04 — Services &amp; fees</p>
+  <h1 class="ph-t" data-intro>${L('Ways to work')}${L('<em>together</em>')}</h1>
+  <div class="ph-row"><p class="ph-lede" data-intro-fade>Start small with a site consultation, or hand me the whole project. Every fee is agreed in writing before work begins.</p><p class="ph-side" data-intro-fade>Fees are starting points for projects in Tunisia, excluding VAT. Projects abroad are quoted in euros.</p></div>
+</section>
+<section class="wrap sec-b"><div class="offers">${SERVICES.map((s,i)=>`<article class="offer" id="${s.id}" data-fade>
+  <div class="offer-top"><span>Service ${String.fromCharCode(65+i)}</span><span>${DUR[s.id]}</span></div>
+  <div class="offer-body"><h2>${s.name}</h2><p class="fee">${s.scale}</p><p class="body">${s.d}</p></div>
+  <ul>${s.scope.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <div class="offer-foot"><span class="mono" style="color:var(--graphite)">Agreed in writing</span><a href="#contact" class="ulink">Enquire</a></div>
+</article>`).join('')}</div></section>
+<section class="wrap sec-b">
+  <div class="sec-head"><h2 class="h2" data-lines>${L('How a project <em>unfolds</em>')}</h2><p class="body" data-fade style="max-width:38ch">A typical house takes 14 to 24 months from our first call to the keys.</p></div>
+  <div class="proc">${stages.map(([t,d,dur],i)=>`<div data-fade><span class="k">Stage ${i+1} of 5</span><h3>${t}</h3><p>${d}</p><span class="dur">${dur}</span></div>`).join('')}</div>
+</section>
+<section class="wrap sec-b faq-grid">
+  <h2 class="h2" data-lines>${L('Questions')}</h2>
+  <div class="faq" data-fade>${faq.map(([q,a],i)=>`<details ${i===0?'open':''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+</section>`;
+}
+
+function pageContact(){
+  const types=['House','Interior','Renovation','Consultation','Studio collaboration','Other'];
+  return `
+<section class="ph wrap">
+  <p class="sheet" data-intro-fade>A-05 — Contact</p>
+  <h1 class="ph-t" data-intro>${L('Let’s')}${L('<em>talk.</em>')}</h1>
+  <div class="ph-row"><p class="ph-lede" data-intro-fade>Tell me about the site, what you would like to build and your timeline. I read every enquiry myself and reply within two working days.</p><p class="ph-side" data-intro-fade><span class="avail"><i></i>Taking commissions from January 2027</span></p></div>
+</section>
+<section class="wrap grid contact-grid sec-b">
+  <aside class="c-info">
+    <div class="call-box"><b>Free 20-minute call</b><p>Not sure where to start? Mention it in your message or on WhatsApp and I will suggest a time.</p></div>
+    <div class="c-item"><span class="label">Email</span><span class="v"><a href="mailto:hello@inesmarzouki.com">hello@inesmarzouki.com</a></span><button type="button" class="copy" data-copy="hello@inesmarzouki.com">Copy address</button></div>
+    <div class="c-item"><span class="label">Telephone</span><span class="v"><a href="tel:+21698214530">+216 98 214 530</a></span><button type="button" class="copy" data-copy="+216 98 214 530">Copy number</button></div>
+    <div class="c-item"><span class="label">WhatsApp</span><span class="v"><a href="https://wa.me/21698214530" target="_blank" rel="noopener">+216 98 214 530</a></span><p>The fastest way to reach me. Send site photos here too.</p></div>
+    <div class="c-item"><span class="label">Studio</span><span class="v">La Marsa, Tunis</span><p>Meetings by appointment, at the studio or on your site. <a href="https://www.google.com/maps/search/?api=1&query=La+Marsa+Tunis" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line)">Open in Maps</a></p></div>
+    <div class="c-item"><span class="label">Hours</span><span class="v">Mon – Fri<br>9:00 – 18:00</span><p>Site visits on Saturdays by arrangement.</p></div>
+  </aside>
+  <div class="c-form">
+    <form id="enquiry" novalidate>
+      <div class="f-row">
+        <div class="field"><label for="f-name">Full name</label><input type="text" id="f-name" name="name" autocomplete="name" placeholder="Your name"><span class="err" id="e-name" aria-live="polite"></span></div>
+        <div class="field"><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" placeholder="name@example.com"><span class="err" id="e-email" aria-live="polite"></span></div>
+      </div>
+      <div class="f-row">
+        <div class="field"><label for="f-phone">Phone <span style="text-transform:none;letter-spacing:0">(optional)</span></label><input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="+216 …"><span class="err"></span></div>
+        <div class="field"><label for="f-budget">Estimated budget</label><select id="f-budget" name="budget"><option value="">Select a range</option><option>Under 150,000 TND</option><option>150,000 – 500,000 TND</option><option>500,000 – 1.5M TND</option><option>Above 1.5M TND</option><option>Studio collaboration (day rate)</option><option>Not yet defined</option></select><span class="err" id="e-budget" aria-live="polite"></span></div>
+      </div>
+      <fieldset class="field" data-field="type"><legend>Project type</legend><div class="chips">${types.map((t,i)=>`<input type="radio" name="type" id="f-type-${i}" value="${t}"><label for="f-type-${i}">${t}</label>`).join('')}</div><span class="err" id="e-type" aria-live="polite"></span></fieldset>
+      <div class="field"><label for="f-message">Project description</label><span class="hint" id="f-count">0 / 30 min</span><textarea id="f-message" name="message" rows="5" placeholder="Where is the site, what would you like to build or change, and when?"></textarea><span class="err" id="e-message" aria-live="polite"></span></div>
+      <div class="form-status" id="f-status" role="alert" hidden></div>
+      <div class="submit-row"><button type="submit" class="submit" id="f-submit"><span>Send enquiry</span><i class="arr"></i></button><p class="fine">I use your details only to reply to this enquiry.</p></div>
+    </form>
+    <div class="sent" id="sent" hidden tabindex="-1"></div>
+  </div>
+</section>`;
+}
+
+
+const pageNF=()=>`<section class="wrap nf"><p class="sheet">Sheet missing · 404</p><h1 class="ph-t" data-intro>${L('Not on')}${L('<em>the drawings.</em>')}</h1><a href="#home" class="ulink" style="justify-self:start">Back to the index</a></section>`;
+
+/* =================== BEHAVIOUR =================== */
+function bindForm(root){
+  const f=$('#enquiry',root);if(!f)return;
+  const rules={
+    name:v=>v.trim().length>=2||'Enter your full name.',
+    email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())||'Enter a valid email address, for example name@example.com.',
+    budget:v=>!!v||'Select an estimated budget range.',
+    type:v=>!!v||'Choose the type of project.',
+    message:v=>v.trim().length>=30||`Describe the project in at least 30 characters (${v.trim().length} so far).`
+  };
+  const val=id=>id==='type'?(($('input[name=type]:checked',f)||{}).value||''):f.elements[id].value;
+  const wrapOf=id=>id==='type'?$('[data-field=type]',f):f.elements[id].closest('.field');
+  const check=id=>{const r=rules[id](val(id)),ok=r===true,w=wrapOf(id);w.classList.toggle('invalid',!ok);$('.err',w).textContent=ok?'':r;
+    $$('input,select,textarea',w).forEach(el=>{el.setAttribute('aria-invalid',String(!ok));el.setAttribute('aria-describedby','e-'+id)});return ok};
+  ['name','email','budget','message'].forEach(id=>{const el=f.elements[id];
+    el.addEventListener('blur',()=>{if(el.value)check(id)});
+    el.addEventListener(id==='budget'?'change':'input',()=>{if(wrapOf(id).classList.contains('invalid')||id==='budget')check(id)})});
+  $$('input[name=type]',f).forEach(r=>r.addEventListener('change',()=>check('type')));
+  const msg=f.elements.message,cnt=$('#f-count',f);
+  msg.addEventListener('input',()=>{const n=msg.value.trim().length;cnt.textContent=n>=30?`${n} characters`:`${n} / 30 min`});
+  const status=$('#f-status',f),btn=$('#f-submit',f);
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const bad=Object.keys(rules).filter(id=>!check(id));
+    if(bad.length){status.hidden=false;status.className='form-status is-error';status.textContent=`${bad.length===1?'One field needs':bad.length+' fields need'} attention before the enquiry can be sent.`;
+      const first=bad[0]==='type'?$('input[name=type]',f):f.elements[bad[0]];first.focus();return}
+    if(navigator.onLine===false){status.hidden=false;status.className='form-status is-error';status.textContent='You appear to be offline. Check your connection and send the enquiry again.';return}
+    status.hidden=true;btn.disabled=true;btn.firstElementChild.textContent='Sending…';
+    setTimeout(()=>{
+      const ref='AN-'+new Date().toISOString().slice(2,10).replace(/-/g,'')+'-'+String(Math.floor(1000+Math.random()*9000));
+      const first=f.elements.name.value.trim().split(/\s+/)[0];
+      const sent=$('#sent',root);
+      sent.innerHTML=`<span class="label">Enquiry received</span><h2>Thank you, <em>${first.replace(/[<>&"]/g,'')}.</em></h2><p class="body">I will reply to <strong>${f.elements.email.value.trim().replace(/[<>&"]/g,'')}</strong> within two working days. Please keep your reference for any follow-up.</p><dl><div><dt>Reference</dt><dd class="mono">${ref}</dd></div><div><dt>Project type</dt><dd>${val('type')}</dd></div><div><dt>Budget</dt><dd>${val('budget')}</dd></div></dl><div><button type="button" class="cta" id="again">Send another enquiry <i class="arr"></i></button></div>`;
+      f.hidden=true;sent.hidden=false;sent.focus({preventScroll:true});
+      if(G())gsap.from(sent.children,{clipPath:'inset(0% 100% 0% 0%)',duration:1,stagger:.08,ease:'power3.inOut',clearProps:'clipPath'});
+      $('#again',sent).addEventListener('click',()=>{f.reset();cnt.textContent='0 / 30 min';$$('.field',f).forEach(w=>w.classList.remove('invalid'));$$('.err',f).forEach(e=>e.textContent='');btn.disabled=false;btn.firstElementChild.textContent='Send enquiry';sent.hidden=true;f.hidden=false;f.elements.name.focus()});
+      refreshST();
+    },1300);
+  });
+}
+
+function bindWork(root){
+  if(!$('#index',root))return;
+  $$('[data-filter]',root).forEach(b=>b.addEventListener('click',()=>{
+    const g=b.dataset.filter;$$('[data-filter]',root).forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    const rows=$$('.sheet-row',root),apply=()=>rows.forEach(r=>r.classList.toggle('is-out',g!=='All'&&r.dataset.group!==g));
+    if(G()){gsap.to(rows,{clipPath:'inset(0% 0% 100% 0%)',duration:.4,ease:'power2.in',onComplete:()=>{apply();gsap.fromTo(rows.filter(r=>!r.classList.contains('is-out')),{clipPath:'inset(0% 0% 100% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:.9,stagger:.08,ease:'power3.inOut',clearProps:'clipPath'});refreshST()}})}else{apply();refreshST()}
+  }));
+}
+function bindHS(root){
+  const hs=$('#hs',root);if(!hs)return;
+  const cnt=$('#hsCount',root),cards=$$('.hcard',hs),n=cards.length;
+  const step=()=>cards[0].getBoundingClientRect().width+parseFloat(getComputedStyle(hs).columnGap||0);
+  const upd=()=>{const i=Math.min(n-1,Math.round(hs.scrollLeft/step()));cnt.textContent=`${String(i+1).padStart(2,'0')} / ${String(n).padStart(2,'0')}`};
+  hs.addEventListener('scroll',upd,{passive:true});
+  $$('[data-hs]',root).forEach(b=>b.addEventListener('click',()=>hs.scrollBy({left:step()*+b.dataset.hs,behavior:REDUCE?'auto':'smooth'})));
+  let down=false,moved=0,sx=0,sl=0;
+  hs.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=hs.scrollLeft;hs.classList.add('drag')});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));hs.scrollLeft=sl-dx});
+  addEventListener('pointerup',()=>{if(!down)return;down=false;hs.classList.remove('drag');const i=Math.round(hs.scrollLeft/step());hs.scrollTo({left:i*step(),behavior:'smooth'})});
+  hs.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true);
+}
+function bindCommon(root){
+  $$('[data-copy]',root).forEach(b=>b.addEventListener('click',()=>{
+    const t=b.dataset.copy,orig=b.textContent,done=m=>{b.textContent=m;setTimeout(()=>b.textContent=orig,1800)};
+    const sel=()=>{const v=b.previousElementSibling;const r=document.createRange();r.selectNodeContents(v);const s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected — press Ctrl/⌘ C')};
+    try{navigator.clipboard.writeText(t).then(()=>done('Copied'),sel)}catch(e){sel()}
+  }));
+  $$('[data-top]',root).forEach(b=>b.addEventListener('click',()=>scrollTo0(false)));
+  $$('[data-scroll-next]',root).forEach(b=>b.addEventListener('click',()=>{const t=$('#intro',root);if(!t)return;lenis?lenis.scrollTo(t,{offset:0,duration:1.6}):t.scrollIntoView({behavior:REDUCE?'auto':'smooth'})}));
+}
+
+
+
+/* =================== MOTION =================== */
+let lenis=null;
+function refreshST(){if(window.ScrollTrigger)requestAnimationFrame(()=>ScrollTrigger.refresh())}
+function scrollTo0(instant=true){if(lenis)lenis.scrollTo(0,{immediate:instant,force:true,duration:1.4});else window.scrollTo({top:0,behavior:instant||REDUCE?'auto':'smooth'})}
+function setupScroll(root){
+  if(!ST())return;
+  const PLOT0='inset(-20% 100% -20% 0%)',PLOT1='inset(-20% 0% -20% 0%)';
+  $$('[data-reveal]',root).forEach(el=>{
+    const st={trigger:el,start:'top 85%',once:true};
+    gsap.fromTo(el,{'--bp':.62},{'--bp':0,duration:1.8,ease:'power2.inOut',scrollTrigger:st});
+    gsap.fromTo($('.media-z',el),{filter:'grayscale(1) contrast(1.3) brightness(1.06)'},{filter:'grayscale(0) contrast(1) brightness(1)',duration:2,ease:'power2.inOut',clearProps:'filter',scrollTrigger:{...st}});
+  });
+  $$('[data-fade]',root).forEach(el=>gsap.fromTo(el,{clipPath:'inset(0% 0% 100% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.2,ease:'power3.inOut',clearProps:'clipPath',scrollTrigger:{trigger:el,start:'top 90%',once:true}}));
+  $$('[data-lines]',root).forEach(el=>gsap.fromTo($$('.ln>span',el),{clipPath:PLOT0},{clipPath:PLOT1,duration:1.3,stagger:.18,ease:'power2.inOut',clearProps:'clipPath',scrollTrigger:{trigger:el,start:'top 90%',once:true}}));
+  $$('.mk',root).forEach(el=>gsap.fromTo(el,{'--mk':'0%'},{'--mk':'100%',ease:'none',scrollTrigger:{trigger:el,start:'top 85%',end:'top 50%',scrub:.5}}));
+  $$('.plan-box',root).forEach(b=>gsap.from($$('rect',b),{opacity:0,duration:.8,stagger:.05,ease:'power2.out',scrollTrigger:{trigger:b,start:'top 85%',once:true}}));
+  refreshST();
+}
+function enter(root,delay=0){
+  if(!G())return;
+  const lines=$$('[data-intro] .ln>span',root),fades=$$('[data-intro-fade]',root),dims=$$('[data-dim]',root).slice(0,1);
+  const tl=gsap.timeline({delay});
+  if(lines.length)tl.fromTo(lines,{clipPath:'inset(-20% 100% -20% 0%)'},{clipPath:'inset(-20% 0% -20% 0%)',duration:1.2,stagger:.22,ease:'power2.inOut',clearProps:'clipPath'},0);
+  if(fades.length)tl.fromTo(fades,{opacity:0},{opacity:1,duration:1,stagger:.06,ease:'power1.out'},.4);
+  if(dims.length)tl.fromTo(dims,{'--d':0},{'--d':1,duration:1.6,ease:'expo.inOut'},.6);
+  return tl;
+}
+
+/* =================== ROUTER =================== */
+const app=$('#app'),nav=$('#nav'),menu=$('#menu'),menuBtn=$('#menuBtn');
+function resolve(){const h=decodeURIComponent(location.hash.slice(1))||'home';if(PAGES[h])return{name:h};const p=PROJECTS.find(x=>x.slug===h);return p?{name:'project',p}:{name:'404'}}
+function setMeta(t,d){document.title=t;let m=document.querySelector('meta[name="description"]');if(!m){m=document.createElement('meta');m.name='description';document.head.appendChild(m)}m.content=d}
+function render(){
+  const r=resolve();
+  if(window.ScrollTrigger)ScrollTrigger.getAll().forEach(t=>t.kill());
+  let html;
+  if(r.name==='project'){html=pageProject(r.p);setMeta(`${r.p.title}, ${r.p.location} — Inès Marzouki, Architect`,r.p.short)}
+  else if(r.name==='404'){html=pageNF();setMeta('Page not found — Inès Marzouki','This page does not exist.')}
+  else{html={home:pageHome,work:pageWork,about:pageAbout,services:pageServices,contact:pageContact}[r.name]();setMeta(...META[r.name])}
+  app.innerHTML=html+footer();
+  const key=r.name==='project'?'work':r.name;
+  $$('[data-k]').forEach(a=>{const on=a.dataset.k===key;a.classList.toggle('active',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  hydrate(app);bindCommon(app);bindForm(app);bindWork(app);bindHS(app);
+  scrollTo0(true);setupScroll(app);
+}
+function labelFor(){const r=resolve();if(r.name==='project')return[SHEET(PROJECTS.indexOf(r.p)),r.p.title];const n=NAV.find(x=>x[0]===r.name);return n?[n[1],n[2]]:['A-00','Not found']}
+let busy=false,queued=false;
+async function navigate(){
+  if(busy){queued=true;return}
+  busy=true;setMenu(false);
+  const cur=$('#curtain');
+  if(G()){
+    const [c,l]=labelFor();$('#curtainCode').textContent=c;$('#curtainLabel').textContent=l;
+    await gsap.timeline().set(cur,{visibility:'visible',xPercent:-100}).to(cur,{xPercent:0,duration:.85,ease:'expo.inOut'}).fromTo('.curtain-in>*',{yPercent:120},{yPercent:0,duration:.7,stagger:.06,ease:'expo.out'},'-=.3');
+    render();enter(app,.35);
+    await gsap.timeline().to('.curtain-in>*',{yPercent:-120,duration:.5,stagger:.04,ease:'expo.in'}).to(cur,{xPercent:100,duration:.95,ease:'expo.inOut'},'-=.15').set(cur,{visibility:'hidden'});
+  }else render();
+  busy=false;if(queued){queued=false;navigate()}
+}
+function setMenu(open){
+  menu.classList.toggle('open',open);menu.setAttribute('aria-hidden',String(!open));
+  menuBtn.setAttribute('aria-expanded',String(open));$('#menuLabel').textContent=open?'Close':'Menu';
+  if(lenis)open?lenis.stop():lenis.start();
+}
+menuBtn.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setMenu(false)});
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey)return;
+  const h=a.getAttribute('href');e.preventDefault();
+  if(h===location.hash||(h==='#home'&&!location.hash)){setMenu(false);scrollTo0(false);return}
+  location.hash=h;
+});
+window.addEventListener('hashchange',navigate);
+let lastY=0;
+function onScroll(y){nav.classList.toggle('hide',y>lastY&&y>160&&!menu.classList.contains('open'));lastY=y}
+
+/* =================== CAD CURSOR =================== */
+if(FINE&&!REDUCE){
+  document.body.classList.add('has-cursor');
+  const x=$('#xh'),c=$('#xhc');let mx=-99,my=-99,cx=-99,cy=-99;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
+  (function loop(){cx+=(mx-cx)*.4;cy+=(my-cy)*.4;x.style.transform=`translate(${cx}px,${cy}px)`;c.style.transform=`translate(${cx}px,${cy}px)`;c.textContent=`x ${String(Math.round(mx*2.5)).padStart(4,'0')}  y ${String(Math.round((my+(window.scrollY||0))*2.5)).padStart(5,'0')} mm`;requestAnimationFrame(loop)})();
+  document.addEventListener('mouseover',e=>{x.classList.toggle('link',!!e.target.closest('a,button,label,summary,select,.hs'))});
+}
+
+/* =================== BOOT =================== */
+function boot(){
+  if(window.gsap&&window.ScrollTrigger)gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis&&!REDUCE){
+    try{lenis=new Lenis({duration:1.2,smoothWheel:true});
+      lenis.on('scroll',e=>{if(window.ScrollTrigger)ScrollTrigger.update();onScroll(e.scroll)});
+      if(window.gsap){gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}else{const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
+    }catch(e){lenis=null}
+  }
+  if(!lenis)addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+  if('scrollRestoration' in history)history.scrollRestoration='manual';
+  render();
+  const loader=$('#loader');
+  if(!G()){setTimeout(()=>loader.classList.add('done'),REDUCE?0:1200);return}
+  gsap.set($$('[data-intro] .ln>span',app),{clipPath:'inset(-20% 100% -20% 0%)'});gsap.set($$('[data-intro-fade]',app),{opacity:0});
+  gsap.timeline({delay:2.1}).to(loader,{clipPath:'inset(0 0 100% 0)',duration:1.1,ease:'expo.inOut'}).add(()=>enter(app,0),'-=.5').set(loader,{display:'none'});
+}
+boot();
+})();
+</script>
+
+</body></html>
