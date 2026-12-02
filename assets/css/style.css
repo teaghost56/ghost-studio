@@ -6583,3 +6583,105 @@ button.ffold__front:focus-visible { outline: 3px solid var(--chart-ink); outline
 @media (max-width: 900px) { .sgal__strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .sgal__strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .board-wall > .idreel { grid-column: 1 / -1; width: 100%; box-sizing: border-box; }
+
+/* FR / EN language switch in the top bar */
+.gs-lang {
+  display: inline-flex; align-items: center; gap: 2px;
+  padding: 3px; margin-left: auto; margin-right: 12px;
+  border-radius: 999px; background: rgba(22, 21, 20, 0.08);
+}
+.gs-lang__btn {
+  appearance: none; border: 0; background: none; cursor: pointer;
+  font: inherit; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+  min-width: 36px; min-height: 32px; padding: 0 9px; border-radius: 999px;
+  color: var(--chart-ink);
+}
+.gs-lang__btn.is-on { background: var(--chart-ink); color: #f7f4ef; }
+.gs-lang__btn:not(.is-on):hover { color: var(--red); }
+.gs-lang__btn:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.nav__links + .gs-lang { margin-left: 16px; }
+@media (max-width: 760px) { .gs-lang { margin-right: 8px; } }
+
+/* Language switch sits under the "Start a project" button */
+.nav__cta-col { position: relative; display: flex; flex-direction: column; align-items: center; }
+.nav__cta-col .gs-lang {
+  position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  margin: 0; background: #f7f4ef; box-shadow: 0 6px 16px -8px rgba(22, 21, 20, 0.35), inset 0 0 0 1px rgba(22, 21, 20, 0.1);
+}
+.nav__cta-col .gs-lang__btn { min-height: 28px; min-width: 34px; }
+@media (max-width: 760px) {
+  /* the button is hidden on phones: keep the switch next to the menu button */
+  .nav__cta-col { margin-left: auto; margin-right: 8px; }
+  .nav__cta-col .gs-lang { position: static; transform: none; background: rgba(22, 21, 20, 0.08); box-shadow: none; }
+}
+
+/* Studio · Web · Social centred in the bar */
+@media (min-width: 761px) {
+  .nav__links { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+}
+
+/* Logo colour: Deep Red #A8221D everywhere on the site */
+.logo, .nav.is-open .logo, .footer__word, .notfound__ghost, .cfold__logo {
+  --logo-body: #A8221D;
+  --logo-l2: #A8221D;
+}
+
+.nav__cta-col .gs-lang { transition: opacity 0.25s var(--ease), visibility 0.25s; }
+.nav.is-hidden .nav__cta-col .gs-lang { opacity: 0; visibility: hidden; }
+
+/* Dark capsule style, only for "Start a project" and the FR | EN switch */
+@media (min-width: 761px) {
+  .nav .nav__cta {
+    height: 48px; padding: 0 6px 0 6px; border-radius: 999px;
+    background: #161514; color: #F2ECE2;
+    box-shadow: 0 12px 26px -14px rgba(22, 21, 20, 0.55);
+  }
+  .nav .nav__cta { position: relative; padding-inline: 26px; }
+  .nav .nav__cta::before {
+    content: ""; position: absolute; inset: 5px; border-radius: inherit;
+    box-shadow: inset 0 0 0 1px rgba(242, 236, 226, 0.22); pointer-events: none;
+  }
+  .nav .nav__cta:hover { background: #A8221D; color: #fff; }
+  .nav .nav__cta:hover::before { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35); }
+}
+.gs-lang {
+  background: #161514; padding: 4px; gap: 0;
+  box-shadow: 0 10px 22px -12px rgba(22, 21, 20, 0.55);
+}
+.nav__cta-col .gs-lang { background: #161514; top: calc(100% + 10px); box-shadow: 0 10px 22px -12px rgba(22, 21, 20, 0.55); }
+.gs-lang__btn { color: rgba(242, 236, 226, 0.72); min-height: 30px; }
+.gs-lang__btn + .gs-lang__btn { position: relative; }
+.gs-lang__btn.is-on { background: transparent; color: #F2ECE2; box-shadow: inset 0 0 0 1px rgba(242, 236, 226, 0.35); }
+.gs-lang__btn:not(.is-on):hover { color: #fff; }
+.gs-lang__btn:focus-visible { outline: 2px solid #F2ECE2; outline-offset: 1px; }
+@media (max-width: 760px) {
+  .nav__cta-col .gs-lang { background: #161514; }
+}
+/* FR | EN centred on the page, under the links */
+.gs-lang--center {
+  position: absolute; left: 50%; top: calc(100% + 6px); transform: translateX(-50%);
+  margin: 0; transition: opacity 0.25s var(--ease), visibility 0.25s;
+}
+.nav.is-hidden .gs-lang--center { opacity: 0; visibility: hidden; }
+@media (min-width: 761px) { .hero { padding-top: calc(var(--nav-h) + 80px); } }
+
+/* Real screenshots (projects without a live build) */
+.ffold__shot { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.demo__shots { background: #f7f6f3; }
+.demo__shots figure { margin: 0; position: relative; }
+.demo__shots img { display: block; width: 100%; height: auto; }
+.demo__shots figcaption {
+  position: sticky; bottom: 10px; margin: -44px 0 10px 12px; width: fit-content;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  background: #161514; color: #f7f4ef; padding: 6px 10px; border-radius: 999px;
+}
+.demo__shots figure + figure { border-top: 6px solid #ecebe7; }
+.shots { background: var(--stage, #ecebe7); border-radius: 22px; padding: clamp(18px, 3vw, 40px); }
+.shots__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
+.shots__grid li { display: grid; gap: 8px; }
+.shots__item { display: block; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 34px -22px rgba(22, 23, 26, 0.55); aspect-ratio: 16 / 11; transition: transform 0.35s var(--ease); }
+.shots__item img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.shots__item:hover { transform: translateY(-5px); }
+.shots__item:focus-visible { outline: 3px solid var(--chart-ink); outline-offset: 4px; }
+.shots__label { font-size: var(--t-sm); color: var(--ink-60); }
+@media (max-width: 760px) { .shots__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

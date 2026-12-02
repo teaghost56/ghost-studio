@@ -395,8 +395,8 @@
           <div class="ffold ffold--nest">
             <span class="ffold__back" aria-hidden="true"></span>
             <span class="ffold__sheets" aria-hidden="true">
-              ${sheet('ffold__sheet--a', `<span class="ffold__screen">${U.siteScreen(p, 'desktop')}</span>`)}
-              ${sheet('ffold__sheet--b', `<span class="ffold__screen ffold__screen--m">${U.siteScreen(p, 'mobile')}</span>`)}
+              ${sheet('ffold__sheet--a', `<span class="ffold__screen">${p.shots ? `<img class="ffold__shot" src="assets/img/${p.slug}/${p.shots[0][0]}-sm.webp" alt="" loading="lazy">` : U.siteScreen(p, 'desktop')}</span>`)}
+              ${sheet('ffold__sheet--b', `<span class="ffold__screen ffold__screen--m">${p.shotsMobile ? `<img class="ffold__shot" src="assets/img/${p.slug}/${p.shotsMobile}-sm.webp" alt="" loading="lazy">` : U.siteScreen(p, 'mobile')}</span>`)}
               ${sheet('ffold__sheet--c', `<span class="ffold__swatches">${sw}</span><span class="ffold__type">Aa</span>`)}
             </span>
             ${subs}
@@ -414,8 +414,8 @@
           <a class="ffold" href="${U.projectUrl(p)}" aria-label="Open project ${esc(p.name)}, ${esc(p.category)}">
             <span class="ffold__back" aria-hidden="true"></span>
             <span class="ffold__sheets" aria-hidden="true">
-              ${sheet('ffold__sheet--a', `<span class="ffold__screen">${U.siteScreen(p, 'desktop')}</span>`)}
-              ${sheet('ffold__sheet--b', `<span class="ffold__screen ffold__screen--m">${U.siteScreen(p, 'mobile')}</span>`)}
+              ${sheet('ffold__sheet--a', `<span class="ffold__screen">${p.shots ? `<img class="ffold__shot" src="assets/img/${p.slug}/${p.shots[0][0]}-sm.webp" alt="" loading="lazy">` : U.siteScreen(p, 'desktop')}</span>`)}
+              ${sheet('ffold__sheet--b', `<span class="ffold__screen ffold__screen--m">${p.shotsMobile ? `<img class="ffold__shot" src="assets/img/${p.slug}/${p.shotsMobile}-sm.webp" alt="" loading="lazy">` : U.siteScreen(p, 'mobile')}</span>`)}
               ${sheet('ffold__sheet--c', `<span class="ffold__swatches">${sw}</span><span class="ffold__type">Aa</span>`)}
             </span>
             <span class="ffold__front">
@@ -621,6 +621,19 @@
   /* ── Project page ── */
   function webShowcase(p) {
     const img = p.images || {};
+    if (p.shots) {
+      const src = (n, sm) => `assets/img/${p.slug}/${n}${sm ? '-sm' : ''}.webp`;
+      return `<div class="detail__boards">
+      <div class="board board--hero reveal"><div class="board__browser-xl">${U.browser(p, { image: img.desktop })}</div></div>
+      <div class="board-pair">
+        <div class="board board--long reveal"><div class="board__long">${U.browser(p, { image: img.full })}</div></div>
+        <div class="board board--phones reveal"><div class="board__phones">${U.phone(p, { image: img.mobile })}</div></div>
+      </div>
+      <div class="board shots reveal"><ul class="shots__grid">${each(p.shots.slice(2), ([n, label]) => `
+        <li><a class="shots__item" href="${src(n)}" target="_blank" rel="noopener"><img src="${src(n, true)}" alt="${esc(p.name)}: ${esc(label)}" loading="lazy"></a><span class="shots__label">${esc(label)}</span></li>`)}
+      </ul></div>
+    </div>`;
+    }
     return `<div class="detail__boards">
       <div class="board board--hero reveal"><div class="board__browser-xl">${U.browser(p, { image: img.desktop })}</div></div>
       <div class="board-pair">
@@ -682,16 +695,20 @@
             <div class="demo__chrome"><i></i><i></i><i></i><span>${esc(p.screen.brand)}</span>${p.demo ? `<a class="demo__open" href="${p.demo}" target="_blank" rel="noopener">Open full screen ${ICON.arrowUpRight}</a>` : ''}</div>
             ${p.demo
               ? `<iframe class="demo__iframe" src="${p.demo}" title="${esc(p.name)} website, desktop" loading="lazy" sandbox="allow-scripts allow-forms allow-popups"></iframe>`
-              : `<div class="demo__view">${U.siteScreen(p, 'desktop', true)}</div>`}
+              : p.shots
+                ? `<div class="demo__view demo__shots">${each(p.shots, ([n, label]) => `<figure><img src="assets/img/${p.slug}/${n}.webp" alt="${esc(p.name)}: ${esc(label)}" loading="lazy"><figcaption>${esc(label)}</figcaption></figure>`)}</div>`
+                : `<div class="demo__view">${U.siteScreen(p, 'desktop', true)}</div>`}
           </div>
           <div class="demo__frame demo__frame--mobile">
             ${p.demo
               ? `<iframe class="demo__iframe" src="${p.demo}" title="${esc(p.name)} website, mobile" loading="lazy" sandbox="allow-scripts allow-forms allow-popups"></iframe>`
-              : `<div class="demo__view">${U.siteScreen(p, 'mobile', true)}</div>`}
+              : p.shotsMobile
+                ? `<div class="demo__view demo__shots"><img src="assets/img/${p.slug}/${p.shotsMobile}.webp" alt="${esc(p.name)} on mobile" loading="lazy"></div>`
+                : `<div class="demo__view">${U.siteScreen(p, 'mobile', true)}</div>`}
           </div>
         </div>
         <div class="demo__foot">
-          <p>${p.demo ? 'This is the real website. Click through every page, then switch to mobile.' : 'This is what your clients will see. Scroll inside the preview, then switch to mobile.'}</p>
+          <p>${p.demo ? 'This is the real website. Click through every page, then switch to mobile.' : p.shots ? 'Real screens of the website, page by page. Scroll inside the preview, then switch to mobile.' : 'This is what your clients will see. Scroll inside the preview, then switch to mobile.'}</p>
           <div class="demo__ctas">
             <a class="btn demo__case" href="${U.projectUrl(p)}">Read the case study</a>
             <a class="btn btn--ink demo__start" href="index.html#contact">Start a similar project ${ICON.arrowUpRight}</a>
